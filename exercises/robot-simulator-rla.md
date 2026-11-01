@@ -3,7 +3,7 @@ slug: robot-simulator-rla
 difficulty: 5.0
 tags: [strings, loops]
 ---
-# Robot simulator
+# Robot simulator RLA
 
 La instal·lació de proves d'una fàbrica de robots necessita un programa per verificar els moviments del robot.
 

@@ -3,7 +3,7 @@ slug: tabla-de-multiplicar-1
 difficulty: 3.0
 tags: [loops, for-loop, operators, arithmetic, formatting]
 ---
-# Tabla de multiplicar 1
+# Tabla de multiplicar N a 10
 
 Escribir un programa que muestre la tabla de multiplicar hasta 10, a partir de un número dado.
 

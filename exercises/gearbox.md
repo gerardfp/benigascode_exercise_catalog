@@ -1,7 +1,7 @@
 ---
-slug: class-gearbox
-difficulty: 4.0
-tags: [class]
+slug: gearbox
+difficulty: 3.0
+tags: [classes, oop]
 ---
 # GearBox
 

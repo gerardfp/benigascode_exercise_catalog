@@ -1,58 +1,19 @@
 ---
 slug: fibonacci-n
-difficulty: 4.0
+difficulty: 7.0
 tags: [loops, for-loop, math]
 ---
-# Término N de Fibonacci
+# Fibonacci: termino N
 
-# Término N de la Sucesión de Fibonacci
+Escriu un algoritme que trobi el nombre en la posició N de la Successió de Fibonacci.
 
-## Enunciado
-La sucesión de **Fibonacci** es una secuencia de números donde cada término se obtiene sumando los dos anteriores:
-- $F(0) = 0$
-- $F(1) = 1$
-- $F(N) = F(N-1) + F(N-2)$ para $N >= 2$
+$0,1,1,2,3,5,8,13,21,34,55,89,...$
 
-Escribe un programa en Java que lea un número entero `N` desde la entrada estándar y calcule el valor de $F(N)$.
-
-- Si $N < 0$, el programa debe imprimir: `ERROR`
-- Si $N >= 0$, el programa debe imprimir el número $F(N)$ correspondiente.
-
-## Formato de entrada
+## Input
 Un número entero `N`.
 
-## Formato de salida
-El valor de $F(N)$ o la palabra `ERROR` en una única línea.
-
-## Ejemplo 1
-Entrada:
-```text
-6
-```
-Salida:
-```text
-8
-```
-
-## Ejemplo 2
-Entrada:
-```text
-0
-```
-Salida:
-```text
-0
-```
-
-## Ejemplo 3
-Entrada:
-```text
--3
-```
-Salida:
-```text
-ERROR
-```
+## OUtput
+El número de la successió de Fibonacci que ocupa la posició $N$
 
 ## Solutions
 
@@ -84,26 +45,58 @@ void main() {
 
 ### Test
 ```input
+0
+```
+```output
+0
+```
+
+### Test
+```input
+1
+```
+```output
+1
+```
+
+### Test
+```input
+2
+```
+```output
+1
+```
+
+### Test
+```input
+3
+```
+```output
+2
+```
+
+### Test
+```input
+4
+```
+```output
+3
+```
+
+### Test
+```input
+5
+```
+```output
+5
+```
+
+### Test
+```input
 6
 ```
 ```output
 8
-```
-
-### Test
-```input
-0
-```
-```output
-0
-```
-
-### Test
-```input
--3
-```
-```output
-ERROR
 ```
 
 ### Test

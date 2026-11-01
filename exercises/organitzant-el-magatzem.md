@@ -5,8 +5,8 @@ tags: [arrays, loops, sorting]
 ---
 # Organitzant el magatzem
 
-Una empresa de logística té desitja revisar la política de col·locació de productes al magatzem.
-Actualment la política és colocar els productes que van arribant el més al fons i a l'esquerra possible:
+Una empresa de logística desitja revisar la política de col·locació de productes al magatzem.
+Actualment la política és colocar els productes que van arribant el més **al fons i a l'esquerra** possible:
 
 ![image](assets/organitzant-el-magatzem-img0.png)
 
@@ -149,8 +149,6 @@ abbc
 abb.
 ....
 ```
-#### Explanation
-![image](assets/organitzant-el-magatzem-img2.png)
 
 ### Test
 ```input
@@ -171,7 +169,7 @@ pxx
 ppx
 ```
 #### Explanation
-![image](assets/organitzant-el-magatzem-img3.png)
+![image](assets/organitzant-el-magatzem-img2.png)
 
 ### Test
 ```input
@@ -192,7 +190,7 @@ oooo
 ....
 ```
 #### Explanation
-![image](assets/organitzant-el-magatzem-img4.png)
+![image](assets/organitzant-el-magatzem-img3.png)
 
 ### Test
 ```input
@@ -240,6 +238,8 @@ u.uy.i.y
 uuu.yiy.
 .....y..
 ```
+#### Explanation
+![image](assets/organitzant-el-magatzem-img4.png)
 
 ### Test
 ```input

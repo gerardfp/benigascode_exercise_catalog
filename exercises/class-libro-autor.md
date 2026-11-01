@@ -1,7 +1,7 @@
 ---
 slug: class-libro-autor
 difficulty: 4.0
-tags: [class, L0]
+tags: [class]
 ---
 # Libro
 

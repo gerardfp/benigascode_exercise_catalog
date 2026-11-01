@@ -1,7 +1,7 @@
 ---
-slug: class-equation2d
-difficulty: 5.0
-tags: [arrays, class, math]
+slug: equation2d
+difficulty: 4.0
+tags: [arrays, classes, oop, math]
 ---
 # Equation2d
 

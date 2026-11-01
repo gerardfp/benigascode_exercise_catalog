@@ -3,7 +3,7 @@ slug: sucesion-de-fibonacci-3
 difficulty: 5.0
 tags: [loops, while-loop, math, counters]
 ---
-# Successió de Fibonacci
+# Fibonacci: yes or no?
 
 La successió de Fibonacci comença amb els nombres 0 i 1, i a partir d'aquests, «cada terme és la suma dels dos anteriors». 
 

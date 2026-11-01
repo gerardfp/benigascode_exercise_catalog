@@ -1,7 +1,7 @@
 ---
-slug: class-leds
+slug: leds
 difficulty: 2.0
-tags: [class, booleans]
+tags: [classes, oop, booleans]
 ---
 # Leds
 

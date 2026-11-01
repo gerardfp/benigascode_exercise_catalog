@@ -5,6 +5,9 @@ tags: [arrays, strings, counters, parsing]
 ---
 # Access.log analyzer
 
+![imatge.png](assets/acces-log-analyzer-img0.png)
+
+
 El servidor web emmagatzema el registre (log) dels accessos a l'arxiu `access.log`.
 Cada accés s'emmagatzema en una línia de l'arxiu amb aquest format:
 
@@ -39,13 +42,13 @@ El significat d'aquests camps és el següent:
     %M %U%q %H
     ```
 
-- `%M` és el Mètode (GET, POST, ...)
+    - `%M` és el Mètode (GET, POST, ...)
 
-- `%U` és el path del recurs sol·licitat
+    - `%U` és el path del recurs sol·licitat
 
-- `%q` és la query realitzada sobre el recurs
+    - `%q` és la query realitzada sobre el recurs
 
-- `%H` és el protocol (HTTP/1.0, HTTP/1.1, ...)
+    - `%H` és el protocol (HTTP/1.0, HTTP/1.1, ...)
 
 - `%s` és l'status code que el servidor retorna al client
 

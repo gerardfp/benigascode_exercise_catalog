@@ -1,7 +1,7 @@
 ---
-slug: class-innerbox
-difficulty: 2.0
-tags: [class, math]
+slug: inner-box
+difficulty: 3.0
+tags: [classes, oop, math]
 ---
 # Inner Box
 

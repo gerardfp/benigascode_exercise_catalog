@@ -1,7 +1,7 @@
 ---
-slug: class-equation
-difficulty: 4.0
-tags: [class, math]
+slug: equation
+difficulty: 3.0
+tags: [classes, oop, math]
 ---
 # Equation
 

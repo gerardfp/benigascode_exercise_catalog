@@ -315,7 +315,7 @@ Marx       |Karl |Planificacio i administracio de xarxes| 5.00
 (11 rows)
 ```
 
-### Test private
+### Test
 ```input
 7
 87 Dijkstra, Edsger

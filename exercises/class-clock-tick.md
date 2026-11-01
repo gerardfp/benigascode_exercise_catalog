@@ -3,7 +3,7 @@ slug: class-clock-tick
 difficulty: 6.0
 tags: [class]
 ---
-# Clock tick
+# Class Clock
 
 Implementa els següents mètodes:
 - `Clock.tick()` : augmenta en un segon el temps del rellotge
