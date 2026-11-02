@@ -1,7 +1,7 @@
 ---
 slug: tres-iguales-seguidos
 difficulty: 5.0
-tags: [loops, while-loop, nested-loops, sentinel-loop, flags]
+tags: [loops, nested-loops, sentinel-loop, flags]
 ---
 # Tres iguales seguidos
 

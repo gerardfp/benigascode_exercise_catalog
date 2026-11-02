@@ -1,7 +1,7 @@
 ---
 slug: encontrando-minas
 difficulty: 4.0
-tags: [matrices, 2d-arrays, loops, nested-loops, search]
+tags: [matrices, loops, nested-loops, search]
 ---
 # Trobant mines
 

@@ -1,7 +1,7 @@
 ---
 slug: calcul-de-notes
 difficulty: 2.0
-tags: [conditionals, if-else]
+tags: [conditionals]
 ---
 # Càlcul de notes
 

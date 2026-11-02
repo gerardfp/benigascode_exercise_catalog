@@ -1,7 +1,7 @@
 ---
 slug: fizz-buzz-for
 difficulty: 3.0
-tags: [loops, for-loop, conditionals, operators, modulo]
+tags: [loops, conditionals, operators, modulo]
 ---
 # Fizz Buzz
 

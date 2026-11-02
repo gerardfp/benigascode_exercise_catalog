@@ -1,7 +1,7 @@
 ---
 slug: maquina-parada
 difficulty: 4.0
-tags: [loops, for-loop, relational-operators, counters]
+tags: [loops, relational-operators, counters]
 ---
 # Parada per manteniment
 

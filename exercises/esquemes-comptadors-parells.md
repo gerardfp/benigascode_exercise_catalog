@@ -1,7 +1,7 @@
 ---
 slug: esquemes-comptadors-parells
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, modulo, counters]
+tags: [arrays, loops, operators, modulo, counters]
 ---
 # Comptadors: parells
 

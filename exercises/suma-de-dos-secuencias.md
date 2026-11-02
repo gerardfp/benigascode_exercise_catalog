@@ -1,7 +1,7 @@
 ---
 slug: suma-de-dos-secuencias
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, arithmetic]
+tags: [arrays, loops, operators, arithmetic]
 ---
 # Suma de dos secuencias
 

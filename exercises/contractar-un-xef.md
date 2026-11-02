@@ -1,7 +1,7 @@
 ---
 slug: contractar-un-xef
 difficulty: 1.0
-tags: [strings, scanner, io]
+tags: [strings, io]
 ---
 # Contractar un xef
 

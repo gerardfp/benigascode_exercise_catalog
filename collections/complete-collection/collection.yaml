@@ -7,8 +7,8 @@ visibility: "PUBLIC"
 language: "java"
 runtime: "java-21"
 compile:
-  timeout_seconds: 15
   command: "javac Main.java"
+  timeout_seconds: 15
 execution:
   command: "java Main"
   timeout_seconds: 3

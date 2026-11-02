@@ -1,7 +1,7 @@
 ---
 slug: sucesion-de-fibonacci-3
 difficulty: 5.0
-tags: [loops, while-loop, math, counters]
+tags: [loops, math, counters]
 ---
 # Fibonacci: yes or no?
 

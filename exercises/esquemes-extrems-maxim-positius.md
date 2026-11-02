@@ -1,7 +1,7 @@
 ---
 slug: esquemes-extrems-maxim-positius
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, relational-operators, min-max, filtering]
+tags: [arrays, loops, operators, relational-operators, min-max, filtering]
 ---
 # Extrems: màxim dels positius
 

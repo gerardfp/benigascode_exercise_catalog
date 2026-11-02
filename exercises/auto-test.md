@@ -1,7 +1,7 @@
 ---
 slug: auto-test
 difficulty: 6.0
-tags: [arrays, loops, for-loop, accumulators, filtering]
+tags: [arrays, loops, accumulators, filtering]
 ---
 # Auto-test
 

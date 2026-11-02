@@ -1,7 +1,7 @@
 ---
 slug: cuenta-vocales
 difficulty: 4.0
-tags: [strings, loops, for-loop, counters]
+tags: [strings, loops, counters]
 ---
 # Cuenta vocales
 

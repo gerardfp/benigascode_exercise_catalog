@@ -1,7 +1,7 @@
 ---
 slug: esquemes-comptadors-paraules
 difficulty: 4.0
-tags: [arrays, strings, loops, for-loop, counters, search]
+tags: [arrays, strings, loops, counters, search]
 ---
 # Comptadors: paraules
 

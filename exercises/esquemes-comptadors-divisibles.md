@@ -1,7 +1,7 @@
 ---
 slug: esquemes-comptadors-divisibles
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, modulo, counters]
+tags: [arrays, loops, operators, modulo, counters]
 ---
 # Comptadors: divisibles
 

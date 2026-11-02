@@ -1,7 +1,7 @@
 ---
 slug: recorrer-array
 difficulty: 3.0
-tags: [arrays, strings, loops, for-loop, search]
+tags: [arrays, strings, loops, search]
 ---
 # En qué posiciones está la palabra?
 

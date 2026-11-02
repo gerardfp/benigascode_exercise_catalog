@@ -1,7 +1,7 @@
 ---
 slug: preu-del-ferrocarril
 difficulty: 2.0
-tags: [conditionals, if-else, operators, arithmetic]
+tags: [conditionals, operators, arithmetic]
 ---
 # Preu del ferrocarril
 

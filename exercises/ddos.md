@@ -1,7 +1,7 @@
 ---
 slug: ddos
 difficulty: 5.0
-tags: [loops, while-loop, counters, accumulators]
+tags: [loops, counters, accumulators]
 ---
 # DDoS
 

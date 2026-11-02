@@ -1,7 +1,7 @@
 ---
 slug: cuenta-numeros
 difficulty: 2.0
-tags: [loops, while-loop, sentinel-loop, counters]
+tags: [loops, sentinel-loop, counters]
 ---
 # Cuenta números
 

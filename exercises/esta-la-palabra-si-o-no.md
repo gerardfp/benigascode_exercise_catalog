@@ -1,7 +1,7 @@
 ---
 slug: esta-la-palabra-si-o-no
 difficulty: 4.0
-tags: [arrays, strings, loops, for-loop, flags, search]
+tags: [arrays, strings, loops, flags, search]
 ---
 # Está la palabra? si o no?
 

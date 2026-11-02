@@ -1,7 +1,7 @@
 ---
 slug: analisis-estadistico-de-temperaturas
 difficulty: 5.0
-tags: [loops, while-loop, sentinel-loop, accumulators, min-max]
+tags: [loops, sentinel-loop, accumulators, min-max]
 ---
 # Análisis estadístico de temperaturas
 

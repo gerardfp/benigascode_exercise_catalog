@@ -1,7 +1,7 @@
 ---
 slug: secret-handshake
 difficulty: 4.0
-tags: [conditionals, if-else, operators, bitwise]
+tags: [conditionals, operators, bitwise]
 ---
 # Secret Handshake
 

@@ -1,7 +1,7 @@
 ---
 slug: join
 difficulty: 8.0
-tags: [arrays, loops, nested-loops, scanner]
+tags: [arrays, loops, nested-loops, io]
 ---
 # JOIN
 

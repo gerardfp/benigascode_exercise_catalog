@@ -1,7 +1,7 @@
 ---
 slug: preu-de-lentrada
 difficulty: 3.0
-tags: [conditionals, if-else, relational-operators]
+tags: [conditionals, relational-operators]
 ---
 # Preu de l'entrada
 

@@ -1,7 +1,7 @@
 ---
 slug: mezcla-de-secuencias
 difficulty: 6.0
-tags: [arrays, loops, while-loop, merge, two-pointers]
+tags: [arrays, loops, merge, two-pointers]
 ---
 # Mescla de seqüències
 

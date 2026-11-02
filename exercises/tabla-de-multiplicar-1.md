@@ -1,7 +1,7 @@
 ---
 slug: tabla-de-multiplicar-1
 difficulty: 3.0
-tags: [loops, for-loop, operators, arithmetic, formatting]
+tags: [loops, operators, arithmetic, formatting]
 ---
 # Tabla de multiplicar N a 10
 

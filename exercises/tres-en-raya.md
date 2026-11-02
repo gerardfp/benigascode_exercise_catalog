@@ -1,7 +1,7 @@
 ---
 slug: tres-en-raya
 difficulty: 6.0
-tags: [matrices, 2d-arrays, conditionals]
+tags: [matrices, conditionals]
 ---
 # OXO
 

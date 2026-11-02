@@ -1,7 +1,7 @@
 ---
 slug: suma-4-digitos
 difficulty: 3.0
-tags: [loops, while-loop, operators, arithmetic, modulo, accumulators]
+tags: [loops, operators, arithmetic, modulo, accumulators]
 ---
 # Suma 4 dígits
 

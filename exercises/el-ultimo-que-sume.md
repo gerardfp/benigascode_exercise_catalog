@@ -1,7 +1,7 @@
 ---
 slug: el-ultimo-que-sume
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, arithmetic]
+tags: [arrays, loops, operators, arithmetic]
 ---
 # L'últim que sumi
 

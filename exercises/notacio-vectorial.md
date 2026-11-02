@@ -1,7 +1,7 @@
 ---
 slug: notacio-vectorial
 difficulty: 3.0
-tags: [arrays, loops, for-loop]
+tags: [arrays, loops]
 ---
 # Notació arrays
 

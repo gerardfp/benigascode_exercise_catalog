@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-lineal-posicio
 difficulty: 2.0
-tags: [arrays, loops, for-loop, search]
+tags: [arrays, loops, search]
 ---
 # Cerca lineal: primera posició d'un valor
 

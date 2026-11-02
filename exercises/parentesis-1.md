@@ -1,7 +1,7 @@
 ---
 slug: parentesis-1
 difficulty: 5.0
-tags: [strings, loops, for-loop, counters, parsing]
+tags: [strings, loops, counters, parsing]
 ---
 # Parèntesis
 

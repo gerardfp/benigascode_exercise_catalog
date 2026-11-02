@@ -1,7 +1,7 @@
 ---
 slug: full-de-notes
 difficulty: 4.0
-tags: [loops, while-loop, accumulators, min-max]
+tags: [loops, accumulators, min-max]
 ---
 # Full de notes
 

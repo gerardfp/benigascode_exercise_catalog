@@ -1,7 +1,7 @@
 ---
 slug: fibonacci-n
 difficulty: 7.0
-tags: [loops, for-loop, math]
+tags: [loops, math]
 ---
 # Fibonacci: termino N
 

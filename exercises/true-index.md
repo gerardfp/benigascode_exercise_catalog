@@ -1,7 +1,7 @@
 ---
 slug: true-index
 difficulty: 3.0
-tags: [arrays, loops, for-loop, booleans]
+tags: [arrays, loops, booleans]
 ---
 # True index
 

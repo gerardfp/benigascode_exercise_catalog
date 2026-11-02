@@ -1,7 +1,7 @@
 ---
 slug: sopa-de-lletres
 difficulty: 9.0
-tags: [matrices, 2d-arrays, strings, loops, nested-loops, search]
+tags: [matrices, strings, loops, nested-loops, search]
 ---
 # Sopa de lletres
 

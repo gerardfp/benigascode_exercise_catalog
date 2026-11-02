@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-binaria-iteracions
 difficulty: 6.0
-tags: [arrays, loops, while-loop, search, counters]
+tags: [arrays, loops, search, counters]
 ---
 # Cerca binària: comptador d'iteracions
 

@@ -1,7 +1,7 @@
 ---
 slug: corrigiendo-los-deberes
 difficulty: 4.0
-tags: [loops, while-loop, operators, arithmetic, counters]
+tags: [loops, operators, arithmetic, counters]
 ---
 # Corregint els deures
 

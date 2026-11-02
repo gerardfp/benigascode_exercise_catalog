@@ -1,7 +1,7 @@
 ---
 slug: divisibles-per-3
 difficulty: 2.0
-tags: [loops, for-loop, conditionals, operators, modulo]
+tags: [loops, conditionals, operators, modulo]
 ---
 # Divisibles per 3
 

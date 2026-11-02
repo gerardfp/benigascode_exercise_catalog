@@ -1,7 +1,7 @@
 ---
 slug: esquemes-acumuladors-suma-parells
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, arithmetic, modulo, accumulators, filtering]
+tags: [arrays, loops, operators, arithmetic, modulo, accumulators, filtering]
 ---
 # Acumuladors: suma de parells positius
 

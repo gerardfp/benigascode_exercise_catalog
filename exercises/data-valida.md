@@ -1,7 +1,7 @@
 ---
 slug: data-valida
 difficulty: 3.0
-tags: [conditionals, if-else, booleans]
+tags: [conditionals, booleans]
 ---
 # Data vàlida
 

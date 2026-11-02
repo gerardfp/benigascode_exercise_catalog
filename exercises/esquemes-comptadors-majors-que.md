@@ -1,7 +1,7 @@
 ---
 slug: esquemes-comptadors-majors-que
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, relational-operators, counters]
+tags: [arrays, loops, operators, relational-operators, counters]
 ---
 # Comptadors: majors que
 

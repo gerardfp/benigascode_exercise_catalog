@@ -1,7 +1,7 @@
 ---
 slug: esquemes-mescla-dos-arrays
 difficulty: 5.0
-tags: [arrays, loops, while-loop, merge, two-pointers]
+tags: [arrays, loops, merge, two-pointers]
 ---
 # Mescla: fusió de dos arrays ordenats
 

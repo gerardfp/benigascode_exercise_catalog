@@ -1,7 +1,7 @@
 ---
 slug: esquemes-mescla-sense-duplicats
 difficulty: 7.0
-tags: [arrays, loops, while-loop, merge, two-pointers, filtering]
+tags: [arrays, loops, merge, two-pointers, filtering]
 ---
 # Mescla: unió sense duplicats
 

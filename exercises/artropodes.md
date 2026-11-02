@@ -1,7 +1,7 @@
 ---
 slug: artropodes
 difficulty: 1.0
-tags: [operators, arithmetic, scanner]
+tags: [operators, arithmetic, io]
 ---
 # Artròpodes
 

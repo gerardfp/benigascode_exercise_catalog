@@ -1,7 +1,7 @@
 ---
 slug: cuantas-veces-esta-la-palabra
 difficulty: 4.0
-tags: [arrays, strings, loops, for-loop, counters, search]
+tags: [arrays, strings, loops, counters, search]
 ---
 # Cuántas veces está la palabra?
 

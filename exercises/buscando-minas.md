@@ -1,7 +1,7 @@
 ---
 slug: buscando-minas
 difficulty: 5.0
-tags: [matrices, 2d-arrays, conditionals]
+tags: [matrices, conditionals]
 ---
 # Cercant mines
 

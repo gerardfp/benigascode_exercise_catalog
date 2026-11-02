@@ -1,7 +1,7 @@
 ---
 slug: sucesion-capicua
 difficulty: 4.0
-tags: [arrays, loops, for-loop, flags, two-pointers]
+tags: [arrays, loops, flags, two-pointers]
 ---
 # Capicua
 

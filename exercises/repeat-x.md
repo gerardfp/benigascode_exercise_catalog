@@ -1,7 +1,7 @@
 ---
 slug: repeat-x
 difficulty: 1.0
-tags: [loops, for-loop]
+tags: [loops]
 ---
 # Repeat X
 

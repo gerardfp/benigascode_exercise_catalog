@@ -1,7 +1,7 @@
 ---
 slug: estadisticas-del-partido
 difficulty: 6.0
-tags: [loops, while-loop, conditionals, counters]
+tags: [loops, conditionals, counters]
 ---
 # Estadísticas del partido
 

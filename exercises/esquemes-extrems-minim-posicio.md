@@ -1,7 +1,7 @@
 ---
 slug: esquemes-extrems-minim-posicio
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, relational-operators, min-max]
+tags: [arrays, loops, operators, relational-operators, min-max]
 ---
 # Extrems: mínim i la seva posició
 

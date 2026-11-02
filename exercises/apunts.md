@@ -1,7 +1,7 @@
 ---
 slug: apunts
 difficulty: 5.0
-tags: [arrays, loops, for-loop, sorting]
+tags: [arrays, loops, sorting]
 ---
 # Apunts
 

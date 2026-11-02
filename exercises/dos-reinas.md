@@ -1,7 +1,7 @@
 ---
 slug: dos-reinas
 difficulty: 5.0
-tags: [conditionals, if-else, math]
+tags: [conditionals, math]
 ---
 # Dos Reinas
 

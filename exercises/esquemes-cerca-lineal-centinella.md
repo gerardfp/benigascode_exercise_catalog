@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-lineal-centinella
 difficulty: 4.0
-tags: [loops, while-loop, sentinel-loop, search, flags]
+tags: [loops, sentinel-loop, search, flags]
 ---
 # Cerca lineal: cerca fins a centinella
 

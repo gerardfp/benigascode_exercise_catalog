@@ -1,7 +1,7 @@
 ---
 slug: cuenta-palabras
 difficulty: 2.0
-tags: [strings, loops, while-loop, scanner, counters]
+tags: [strings, loops, counters, io]
 ---
 # Cuenta palabras
 

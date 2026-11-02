@@ -1,7 +1,7 @@
 ---
 slug: scrabble
 difficulty: 3.0
-tags: [strings, loops, for-loop, conditionals, switch]
+tags: [strings, loops, conditionals, switch]
 ---
 # Scrabble
 

@@ -1,7 +1,7 @@
 ---
 slug: numero-primo
 difficulty: 4.0
-tags: [loops, for-loop, math, flags]
+tags: [loops, math, flags]
 ---
 # Determinar si un número es primo
 

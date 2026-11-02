@@ -1,7 +1,7 @@
 ---
 slug: separar-los-pares-de-los-impares
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, modulo, filtering, partitioning]
+tags: [arrays, loops, operators, modulo, filtering, partitioning]
 ---
 # Separar els parells dels imparells
 

@@ -1,7 +1,7 @@
 ---
 slug: esquemes-mescla-interseccio
 difficulty: 7.0
-tags: [arrays, loops, while-loop, merge, two-pointers, search]
+tags: [arrays, loops, merge, two-pointers, search]
 ---
 # Mescla: intersecció de dos arrays ordenats
 

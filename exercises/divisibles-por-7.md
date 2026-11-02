@@ -1,7 +1,7 @@
 ---
 slug: divisibles-por-7
 difficulty: 2.0
-tags: [loops, while-loop, conditionals, operators, modulo]
+tags: [loops, conditionals, operators, modulo]
 ---
 # Divisibles por 7
 

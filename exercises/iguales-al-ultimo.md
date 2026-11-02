@@ -1,7 +1,7 @@
 ---
 slug: iguales-al-ultimo
 difficulty: 4.0
-tags: [arrays, loops, for-loop, counters]
+tags: [arrays, loops, counters]
 ---
 # Iguals a l'últim
 

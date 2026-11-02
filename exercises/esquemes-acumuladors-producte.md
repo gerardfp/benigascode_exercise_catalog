@@ -1,7 +1,7 @@
 ---
 slug: esquemes-acumuladors-producte
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, arithmetic, accumulators]
+tags: [arrays, loops, operators, arithmetic, accumulators]
 ---
 # Acumuladors: producte de no-zeros
 

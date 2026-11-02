@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-lineal-primer-parell
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, modulo, search]
+tags: [arrays, loops, operators, modulo, search]
 ---
 # Cerca lineal: primer nombre parell
 

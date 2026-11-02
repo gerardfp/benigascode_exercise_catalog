@@ -1,7 +1,7 @@
 ---
 slug: ticket-machine
 difficulty: 5.0
-tags: [loops, while-loop, conditionals]
+tags: [loops, conditionals]
 ---
 # Ticket machine
 

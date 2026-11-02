@@ -1,7 +1,7 @@
 ---
 slug: canastas
 difficulty: 4.0
-tags: [loops, while-loop, conditionals]
+tags: [loops, conditionals]
 ---
 # Encistellaments
 

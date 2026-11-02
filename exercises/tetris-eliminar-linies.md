@@ -1,7 +1,7 @@
 ---
 slug: tetris-eliminar-linies
 difficulty: 5.0
-tags: [arrays, matrices, 2d-arrays, loops]
+tags: [arrays, matrices, loops]
 ---
 # Tetris, eliminar línies
 

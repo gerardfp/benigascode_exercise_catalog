@@ -1,7 +1,7 @@
 ---
 slug: la-mida-dun-cargol
 difficulty: 2.0
-tags: [conditionals, if-else, relational-operators]
+tags: [conditionals, relational-operators]
 ---
 # La mida d'un cargol
 

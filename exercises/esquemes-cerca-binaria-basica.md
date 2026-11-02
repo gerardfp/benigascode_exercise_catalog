@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-binaria-basica
 difficulty: 5.0
-tags: [arrays, loops, while-loop, search]
+tags: [arrays, loops, search]
 ---
 # Cerca binària: índex en array ordenat
 

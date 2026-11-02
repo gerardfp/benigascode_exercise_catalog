@@ -1,7 +1,7 @@
 ---
 slug: xarxes-privades
 difficulty: 8.0
-tags: [conditionals, if-else, parsing]
+tags: [conditionals, parsing]
 ---
 # Xarxes privades
 

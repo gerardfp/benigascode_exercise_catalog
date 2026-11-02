@@ -1,7 +1,7 @@
 ---
 slug: orden-en-la-cola
 difficulty: 6.0
-tags: [arrays, loops, for-loop, flags, search]
+tags: [arrays, loops, flags, search]
 ---
 # Orden en la cola
 

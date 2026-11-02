@@ -1,7 +1,7 @@
 ---
 slug: bola-de-fuego
 difficulty: 7.0
-tags: [basico, matrices, simulacion, juegos]
+tags: [matrices, juegos]
 ---
 # ¡Lanza la bola de fuego!
 

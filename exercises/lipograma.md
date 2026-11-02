@@ -1,7 +1,7 @@
 ---
 slug: lipograma
 difficulty: 5.0
-tags: [strings, loops, for-loop, flags, search]
+tags: [strings, loops, flags, search]
 ---
 # Lipograma
 

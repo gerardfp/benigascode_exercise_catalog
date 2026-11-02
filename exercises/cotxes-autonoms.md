@@ -1,7 +1,7 @@
 ---
 slug: cotxes-autonoms
 difficulty: 3.0
-tags: [conditionals, if-else, operators, booleans, logical-operators]
+tags: [conditionals, operators, booleans, logical-operators]
 ---
 # Cotxes autònoms
 

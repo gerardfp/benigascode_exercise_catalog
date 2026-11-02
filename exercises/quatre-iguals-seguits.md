@@ -1,7 +1,7 @@
 ---
 slug: quatre-iguals-seguits
 difficulty: 4.0
-tags: [loops, while-loop, sentinel-loop, counters]
+tags: [loops, sentinel-loop, counters]
 ---
 # Quatre iguals seguits
 

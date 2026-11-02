@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-lineal-ultima-posicio
 difficulty: 4.0
-tags: [arrays, loops, for-loop, search]
+tags: [arrays, loops, search]
 ---
 # Cerca lineal: última posició d'un valor
 

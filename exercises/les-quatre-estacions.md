@@ -1,7 +1,7 @@
 ---
 slug: les-quatre-estacions
 difficulty: 3.0
-tags: [conditionals, if-else]
+tags: [conditionals]
 ---
 # Les quatre estacions
 

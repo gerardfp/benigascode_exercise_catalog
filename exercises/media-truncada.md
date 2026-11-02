@@ -1,7 +1,7 @@
 ---
 slug: media-truncada
 difficulty: 4.0
-tags: [loops, while-loop, operators, arithmetic, accumulators, min-max]
+tags: [loops, operators, arithmetic, accumulators, min-max]
 ---
 # Media truncada
 

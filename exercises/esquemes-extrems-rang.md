@@ -1,7 +1,7 @@
 ---
 slug: esquemes-extrems-rang
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, arithmetic, min-max]
+tags: [arrays, loops, operators, arithmetic, min-max]
 ---
 # Extrems: rang (màxim - mínim)
 

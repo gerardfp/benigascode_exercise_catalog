@@ -1,7 +1,7 @@
 ---
 slug: randomsix
 difficulty: 4.0
-tags: [loops, while-loop, math, random]
+tags: [loops, math]
 ---
 # RandomSix
 

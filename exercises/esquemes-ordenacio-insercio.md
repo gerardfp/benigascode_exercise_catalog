@@ -1,7 +1,7 @@
 ---
 slug: esquemes-ordenacio-insercio
 difficulty: 6.0
-tags: [arrays, loops, nested-loops, while-loop, sorting]
+tags: [arrays, loops, nested-loops, sorting]
 ---
 # Ordenació: inserció directa (Insertion Sort)
 

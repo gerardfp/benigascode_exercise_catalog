@@ -1,7 +1,7 @@
 ---
 slug: doble-join
 difficulty: 10.0
-tags: [arrays, loops, nested-loops, scanner]
+tags: [arrays, loops, nested-loops, io]
 ---
 # Doble JOIN
 
@@ -52,9 +52,9 @@ cognoms|nom|modul|nota
 
 L'amplada de cada columna serà igual a la longitud màxima dels seus valors. La nota s'haurà de posar amb dos decimals. 
 
-Tot el text s'ha d'aliniar a la dreta.
+Tot el text s'ha d'aliniar a l'esquerra.
 
-Per últim caldrà indicar el número de tuples retornades per la consulta: "(X rows)"
+Per últim caldrà indicar el número de tuples retornades per la consulta: `(X rows)`
 
 ## Solutions
 
@@ -95,15 +95,9 @@ void main() {
     int wCognom = 6; // "cognom".length()
     boolean hasDijkstra = false;
     for (int i = 0; i < numAlumnes; i++) {
-        if (alumneCognom[i].equals("Dijkstra")) {
-            hasDijkstra = true;
-        }
         if (alumneCognom[i].length() > wCognom) {
             wCognom = alumneCognom[i].length();
         }
-    }
-    if (hasDijkstra) {
-        wCognom = 7;
     }
 
     int wNom = 3; // "nom".length()
@@ -188,12 +182,12 @@ String dashes(int count) {
 2 2 10
 ```
 ```output
-cognom|nom  |modul         |nota 
-------+-----+--------------+-----
-Turing|Alan |Programacio   |10.00
-Turing|Alan |Bases de dades| 9.00
-Codd  |Edgar|Programacio   | 9.00
-Codd  |Edgar|Bases de dades|10.00
+cognoms|nom  |modul         |nota 
+-------+-----+--------------+-----
+Turing |Alan |Programacio   |10.00
+Turing |Alan |Bases de dades| 9.00
+Codd   |Edgar|Programacio   | 9.00
+Codd   |Edgar|Bases de dades|10.00
 (4 rows)
 ```
 
@@ -209,7 +203,7 @@ Codd  |Edgar|Bases de dades|10.00
 1 1 10
 ```
 ```output
-cognom     |nom |modul                |nota 
+cognoms    |nom |modul                |nota 
 -----------+----+---------------------+-----
 Von Neumann|John|Fonaments de Hardware|10.00
 (1 rows)
@@ -227,7 +221,7 @@ Von Neumann|John|Fonaments de Hardware|10.00
 4096 128 10
 ```
 ```output
-cognom     |nom |modul                |nota 
+cognoms    |nom |modul                |nota 
 -----------+----+---------------------+-----
 Von Neumann|John|Fonaments de Hardware|10.00
 (1 rows)
@@ -257,15 +251,15 @@ Von Neumann|John|Fonaments de Hardware|10.00
 443 23 8
 ```
 ```output
-cognom  |nom  |modul                                      |nota 
---------+-----+-------------------------------------------+-----
-Torvalds|Linus|Implantacio de sistemes operatius          |10.00
-Torvalds|Linus|Planificacio i administracio de xarxes     | 8.00
-Cerf    |Vint |Implantacio de sistemes operatius          | 7.00
-Cerf    |Vint |Implantacio de sistemes operatius          | 7.00
-Rubin   |Andy |Implantacio de sistemes operatius          |10.00
-Rubin   |Andy |Planificacio i administracio de xarxes     | 9.00
-Rubin   |Andy |Programacio                                | 8.00
+cognoms |nom  |modul                                 |nota 
+--------+-----+--------------------------------------+-----
+Torvalds|Linus|Implantacio de sistemes operatius     |10.00
+Torvalds|Linus|Planificacio i administracio de xarxes| 8.00
+Cerf    |Vint |Implantacio de sistemes operatius     | 7.00
+Cerf    |Vint |Implantacio de sistemes operatius     | 7.00
+Rubin   |Andy |Implantacio de sistemes operatius     |10.00
+Rubin   |Andy |Planificacio i administracio de xarxes| 9.00
+Rubin   |Andy |Programacio                           | 8.00
 (7 rows)
 ```
 
@@ -299,7 +293,7 @@ Rubin   |Andy |Programacio                                | 8.00
 47 15 10
 ```
 ```output
-cognom     |nom  |modul                                 |nota 
+cognoms    |nom  |modul                                 |nota 
 -----------+-----+--------------------------------------+-----
 Codd       |Edgar|Formacio i orientacio laboral         | 6.00
 Codd       |Edgar|Gestio de bases de dades              |10.00
@@ -339,14 +333,14 @@ Marx       |Karl |Planificacio i administracio de xarxes| 5.00
 44 106 10
 ```
 ```output
-cognom |nom    |modul             |nota 
--------+-------+------------------+-----
+cognoms |nom    |modul             |nota 
+--------+-------+------------------+-----
 Dijkstra|Edsger |Programacio basica|10.00
-Knuth  |Donald |Programacio basica|10.00
-Floyd  |Robert |Programacio basica|10.00
+Knuth   |Donald |Programacio basica|10.00
+Floyd   |Robert |Programacio basica|10.00
 Thompson|Ken    |Programacio basica|10.00
-Ritchie|Dennis |Programacio basica|10.00
-Kay    |Alan   |Programacio basica|10.00
-Liskov |Barbara|Programacio basica|10.00
+Ritchie |Dennis |Programacio basica|10.00
+Kay     |Alan   |Programacio basica|10.00
+Liskov  |Barbara|Programacio basica|10.00
 (7 rows)
 ```

@@ -1,7 +1,7 @@
 ---
 slug: outline
 difficulty: 8.0
-tags: [arrays, matrices, 2d-arrays, loops, nested-loops]
+tags: [arrays, matrices, loops, nested-loops]
 ---
 # Outline
 

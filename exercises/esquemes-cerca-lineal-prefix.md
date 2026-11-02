@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-lineal-prefix
 difficulty: 4.0
-tags: [arrays, strings, loops, for-loop, search]
+tags: [arrays, strings, loops, search]
 ---
 # Cerca lineal: paraula amb prefix
 

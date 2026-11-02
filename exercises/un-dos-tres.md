@@ -1,7 +1,7 @@
 ---
 slug: un-dos-tres
 difficulty: 3.0
-tags: [conditionals, if-else]
+tags: [conditionals]
 ---
 # Three card poker
 

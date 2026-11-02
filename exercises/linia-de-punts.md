@@ -1,7 +1,7 @@
 ---
 slug: linia-de-punts
 difficulty: 1.0
-tags: [loops, for-loop]
+tags: [loops]
 ---
 # Línia de punts
 

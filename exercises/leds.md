@@ -1,7 +1,7 @@
 ---
 slug: leds
 difficulty: 2.0
-tags: [classes, oop, booleans]
+tags: [booleans, class]
 ---
 # Leds
 

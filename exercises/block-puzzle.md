@@ -1,7 +1,7 @@
 ---
 slug: block-puzzle
 difficulty: 6.0
-tags: [matrices, 2d-arrays, loops, nested-loops]
+tags: [matrices, loops, nested-loops]
 ---
 # Block Puzzle
 

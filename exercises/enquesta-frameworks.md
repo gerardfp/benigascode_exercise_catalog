@@ -1,7 +1,7 @@
 ---
 slug: enquesta-frameworks
 difficulty: 2.0
-tags: [strings, conditionals, if-else, scanner]
+tags: [strings, conditionals, io]
 ---
 # Enquesta frameworks
 

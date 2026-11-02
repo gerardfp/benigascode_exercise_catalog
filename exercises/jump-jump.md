@@ -1,7 +1,7 @@
 ---
 slug: jump-jump
 difficulty: 4.0
-tags: [loops, while-loop]
+tags: [loops]
 ---
 # Jump, jump!
 

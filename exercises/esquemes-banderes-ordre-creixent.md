@@ -1,7 +1,7 @@
 ---
 slug: esquemes-banderes-ordre-creixent
 difficulty: 4.0
-tags: [arrays, loops, for-loop, operators, relational-operators, booleans, flags]
+tags: [arrays, loops, operators, relational-operators, booleans, flags]
 ---
 # Banderes: verificació d'ordre creixent
 

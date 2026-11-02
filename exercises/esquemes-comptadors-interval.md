@@ -1,7 +1,7 @@
 ---
 slug: esquemes-comptadors-interval
 difficulty: 2.0
-tags: [arrays, loops, for-loop, operators, relational-operators, counters]
+tags: [arrays, loops, operators, relational-operators, counters]
 ---
 # Comptadors: nombres en un interval
 

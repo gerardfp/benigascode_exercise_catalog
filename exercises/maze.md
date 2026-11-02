@@ -1,7 +1,7 @@
 ---
 slug: maze
 difficulty: 9.0
-tags: [matrices, 2d-arrays, recursion, backtracking]
+tags: [matrices, recursion, backtracking]
 ---
 # Maze
 

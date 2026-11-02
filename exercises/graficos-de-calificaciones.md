@@ -1,7 +1,7 @@
 ---
 slug: graficos-de-calificaciones
 difficulty: 6.0
-tags: [loops, while-loop, counters, formatting]
+tags: [loops, counters, formatting]
 ---
 # Gràfics de qualificacions
 

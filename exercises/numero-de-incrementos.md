@@ -1,7 +1,7 @@
 ---
 slug: numero-de-incrementos
 difficulty: 4.0
-tags: [loops, while-loop, sentinel-loop, counters]
+tags: [loops, sentinel-loop, counters]
 ---
 # Número de incrementos
 

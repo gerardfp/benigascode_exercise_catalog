@@ -1,7 +1,7 @@
 ---
 slug: vendes-acumulades
 difficulty: 3.0
-tags: [loops, for-loop, operators, arithmetic, accumulators]
+tags: [loops, operators, arithmetic, accumulators]
 ---
 # Vendes acumulades
 

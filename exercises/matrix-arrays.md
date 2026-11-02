@@ -1,7 +1,7 @@
 ---
 slug: matrix-arrays
 difficulty: 4.0
-tags: [matrices, 2d-arrays, loops, nested-loops, counters]
+tags: [matrices, loops, nested-loops, counters]
 ---
 # Matrix
 

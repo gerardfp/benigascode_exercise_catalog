@@ -1,7 +1,7 @@
 ---
 slug: esquemes-acumuladors-suma
 difficulty: 2.0
-tags: [arrays, loops, for-loop, operators, arithmetic, accumulators]
+tags: [arrays, loops, operators, arithmetic, accumulators]
 ---
 # Acumuladors: suma total
 

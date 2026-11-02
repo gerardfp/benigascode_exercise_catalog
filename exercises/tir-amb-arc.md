@@ -1,7 +1,7 @@
 ---
 slug: tir-amb-arc
 difficulty: 3.0
-tags: [conditionals, if-else, math]
+tags: [conditionals, math]
 ---
 # Tir amb arc
 

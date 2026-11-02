@@ -1,7 +1,7 @@
 ---
 slug: separar-los-grandes-de-los-pequenos
 difficulty: 4.0
-tags: [arrays, loops, for-loop, filtering, partitioning]
+tags: [arrays, loops, filtering, partitioning]
 ---
 # Separar los grandes de los pequeños
 

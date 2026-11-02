@@ -1,7 +1,7 @@
 ---
 slug: show-line-numbers
 difficulty: 2.0
-tags: [loops, scanner, io, formatting]
+tags: [loops, io, formatting]
 ---
 # Show line numbers
 

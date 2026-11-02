@@ -1,7 +1,7 @@
 ---
 slug: secuencias-rotativas
 difficulty: 5.0
-tags: [loops, while-loop, sentinel-loop, flags]
+tags: [loops, sentinel-loop, flags]
 ---
 # Parin les rotatives!
 

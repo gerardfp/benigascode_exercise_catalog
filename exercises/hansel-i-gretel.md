@@ -1,7 +1,7 @@
 ---
 slug: hansel-i-gretel
 difficulty: 8.0
-tags: [matrices, 2d-arrays, loops, nested-loops]
+tags: [matrices, loops, nested-loops]
 ---
 # Hansel i Gretel
 

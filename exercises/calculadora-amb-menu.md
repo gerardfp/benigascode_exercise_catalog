@@ -1,7 +1,7 @@
 ---
 slug: calculadora-amb-menu
 difficulty: 3.0
-tags: [conditionals, if-else, switch, operators, arithmetic]
+tags: [conditionals, switch, operators, arithmetic]
 ---
 # Calculadora amb menú
 

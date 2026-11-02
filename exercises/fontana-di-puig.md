@@ -1,7 +1,7 @@
 ---
 slug: fontana-di-puig
 difficulty: 4.0
-tags: [loops, while-loop, counters, accumulators]
+tags: [loops, counters, accumulators]
 ---
 # Fontana di Puig
 

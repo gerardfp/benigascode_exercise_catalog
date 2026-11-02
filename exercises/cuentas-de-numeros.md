@@ -1,7 +1,7 @@
 ---
 slug: cuentas-de-numeros
 difficulty: 4.0
-tags: [loops, while-loop, nested-loops, sentinel-loop, counters]
+tags: [loops, nested-loops, sentinel-loop, counters]
 ---
 # Cuentas de números
 

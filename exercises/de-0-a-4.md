@@ -1,7 +1,7 @@
 ---
 slug: de-0-a-4
 difficulty: 1.0
-tags: [loops, for-loop]
+tags: [loops]
 ---
 # De 0 a 4
 

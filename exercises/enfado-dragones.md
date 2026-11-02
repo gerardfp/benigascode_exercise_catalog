@@ -1,7 +1,7 @@
 ---
 slug: enfado-dragones
 difficulty: 3.0
-tags: [loops, while-loop, conditionals]
+tags: [loops, conditionals]
 ---
 # El enfado de los dragones
 

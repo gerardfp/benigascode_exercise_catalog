@@ -1,7 +1,7 @@
 ---
 slug: emmarcant-les-fotos
 difficulty: 4.0
-tags: [conditionals, if-else, math]
+tags: [conditionals, math]
 ---
 # Emmarcant les fotos
 

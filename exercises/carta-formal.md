@@ -1,7 +1,7 @@
 ---
 slug: carta-formal
 difficulty: 1.0
-tags: [strings, scanner, io, formatting]
+tags: [strings, io, formatting]
 ---
 # Carta formal
 

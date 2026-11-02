@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-binaria-punt-insercio
 difficulty: 6.0
-tags: [arrays, loops, while-loop, search]
+tags: [arrays, loops, search]
 ---
 # Cerca binària: posició d'inserció ordenada
 

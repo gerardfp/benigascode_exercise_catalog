@@ -1,7 +1,7 @@
 ---
 slug: select
 difficulty: 10.0
-tags: [arrays, strings, loops, nested-loops, scanner]
+tags: [arrays, strings, loops, nested-loops, io]
 ---
 # SELECT
 

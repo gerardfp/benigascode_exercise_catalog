@@ -1,7 +1,7 @@
 ---
 slug: llista-despera
 difficulty: 5.0
-tags: [arrays, loops, for-loop, counters, search]
+tags: [arrays, loops, counters, search]
 ---
 # Llista d'espera
 

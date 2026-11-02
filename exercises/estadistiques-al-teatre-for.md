@@ -1,7 +1,7 @@
 ---
 slug: estadistiques-al-teatre-for
 difficulty: 6.0
-tags: [loops, for-loop, conditionals, counters]
+tags: [loops, conditionals, counters]
 ---
 # Estadístiques al teatre
 

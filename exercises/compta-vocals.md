@@ -1,7 +1,7 @@
 ---
 slug: compta-vocals
 difficulty: 3.0
-tags: [strings, loops, for-loop, conditionals, counters]
+tags: [strings, loops, conditionals, counters]
 ---
 # Filtra vocals
 

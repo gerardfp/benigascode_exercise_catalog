@@ -1,7 +1,7 @@
 ---
 slug: pangrama
 difficulty: 5.0
-tags: [arrays, strings, loops, for-loop, booleans, flags]
+tags: [arrays, strings, loops, booleans, flags]
 ---
 # Pangrama
 

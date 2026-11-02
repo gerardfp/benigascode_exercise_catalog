@@ -1,7 +1,7 @@
 ---
 slug: code-analyzer
 difficulty: 4.0
-tags: [strings, loops, while-loop, sentinel-loop, counters]
+tags: [strings, loops, sentinel-loop, counters]
 ---
 # Code analyzer
 

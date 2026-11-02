@@ -1,7 +1,7 @@
 ---
 slug: url-parser
 difficulty: 10.0
-tags: [strings, scanner, parsing]
+tags: [strings, parsing, io]
 ---
 # URL parser
 

@@ -1,7 +1,7 @@
 ---
 slug: inventari
 difficulty: 7.0
-tags: [arrays, loops, while-loop]
+tags: [arrays, loops]
 ---
 # Inventari
 

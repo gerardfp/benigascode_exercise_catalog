@@ -1,7 +1,7 @@
 ---
 slug: impresora-matricial
 difficulty: 4.0
-tags: [loops, while-loop]
+tags: [loops]
 ---
 # Impresora matricial
 

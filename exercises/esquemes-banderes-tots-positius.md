@@ -1,7 +1,7 @@
 ---
 slug: esquemes-banderes-tots-positius
 difficulty: 2.0
-tags: [arrays, loops, for-loop, booleans, flags]
+tags: [arrays, loops, booleans, flags]
 ---
 # Banderes: tots positius
 

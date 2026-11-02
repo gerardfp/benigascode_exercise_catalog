@@ -1,7 +1,7 @@
 ---
 slug: el-conill-i-la-pastanaga
 difficulty: 7.0
-tags: [matrices, 2d-arrays, loops, nested-loops]
+tags: [matrices, loops, nested-loops]
 ---
 # El conill i les pastanagues
 

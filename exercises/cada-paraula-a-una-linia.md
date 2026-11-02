@@ -1,7 +1,7 @@
 ---
 slug: cada-paraula-a-una-linia
 difficulty: 1.0
-tags: [strings, scanner, io]
+tags: [strings, io]
 ---
 # Cada paraula a una línia
 

@@ -1,7 +1,7 @@
 ---
 slug: posicion-de-una-letra
 difficulty: 3.0
-tags: [arrays, strings, loops, for-loop, search]
+tags: [arrays, strings, loops, search]
 ---
 # Posició d'una lletra en un text
 

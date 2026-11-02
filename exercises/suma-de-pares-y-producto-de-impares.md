@@ -1,7 +1,7 @@
 ---
 slug: suma-de-pares-y-producto-de-impares
 difficulty: 3.0
-tags: [loops, while-loop, operators, modulo, accumulators]
+tags: [loops, operators, modulo, accumulators]
 ---
 # Suma de parells i producte d'imparells
 

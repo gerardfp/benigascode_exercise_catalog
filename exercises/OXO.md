@@ -1,7 +1,7 @@
 ---
 slug: OXO
 difficulty: 6.0
-tags: [matrices, 2d-arrays, conditionals]
+tags: [matrices, conditionals]
 ---
 # OXO
 

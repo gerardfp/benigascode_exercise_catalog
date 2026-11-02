@@ -1,7 +1,7 @@
 ---
 slug: distancia-hamming
 difficulty: 4.0
-tags: [strings, loops, for-loop, counters]
+tags: [strings, loops, counters]
 ---
 # Distància Hamming
 

@@ -1,7 +1,7 @@
 ---
 slug: pics-i-valls
 difficulty: 6.0
-tags: [loops, for-loop]
+tags: [loops]
 ---
 # Pics i valls
 

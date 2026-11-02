@@ -1,7 +1,7 @@
 ---
 slug: superposicion-de-capas
 difficulty: 5.0
-tags: [matrices, 2d-arrays, loops, nested-loops]
+tags: [matrices, loops, nested-loops]
 ---
 # Superposición de capas
 

@@ -1,7 +1,7 @@
 ---
 slug: el-primo-del-pueblo
 difficulty: 4.0
-tags: [loops, for-loop, math, flags]
+tags: [loops, math, flags]
 ---
 # El primo del pueblo
 

@@ -1,7 +1,7 @@
 ---
 slug: estan-todos
 difficulty: 5.0
-tags: [arrays, loops, for-loop, flags, search]
+tags: [arrays, loops, flags, search]
 ---
 # Hi sou tots i totes?
 

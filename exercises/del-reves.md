@@ -1,7 +1,7 @@
 ---
 slug: del-reves
 difficulty: 3.0
-tags: [arrays, loops, for-loop, reverse]
+tags: [arrays, loops, reverse]
 ---
 # Del revés
 

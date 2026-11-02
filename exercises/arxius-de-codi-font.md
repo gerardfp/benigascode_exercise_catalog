@@ -1,7 +1,7 @@
 ---
 slug: arxius-de-codi-font
 difficulty: 4.0
-tags: [strings, scanner, io, filtering]
+tags: [strings, io, filtering]
 ---
 # Arxius de codi font
 

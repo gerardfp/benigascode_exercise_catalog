@@ -1,7 +1,7 @@
 ---
 slug: galib
 difficulty: 4.0
-tags: [loops, while-loop, conditionals, counters]
+tags: [loops, conditionals, counters]
 ---
 # Gàlib
 

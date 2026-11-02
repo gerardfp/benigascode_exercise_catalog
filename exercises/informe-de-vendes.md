@@ -1,7 +1,7 @@
 ---
 slug: informe-de-vendes
 difficulty: 4.0
-tags: [arrays, loops, for-loop, accumulators, min-max]
+tags: [arrays, loops, accumulators, min-max]
 ---
 # Informe de vendes
 

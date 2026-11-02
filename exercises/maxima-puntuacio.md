@@ -1,7 +1,7 @@
 ---
 slug: maxima-puntuacio
 difficulty: 4.0
-tags: [strings, loops, while-loop, min-max]
+tags: [strings, loops, min-max]
 ---
 # Màxima puntuació
 

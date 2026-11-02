@@ -1,7 +1,7 @@
 ---
 slug: esquemes-cerca-binaria-primer-major-igual
 difficulty: 6.0
-tags: [arrays, loops, while-loop, search]
+tags: [arrays, loops, search]
 ---
 # Cerca binària: primer element major o igual (lower bound)
 

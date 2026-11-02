@@ -1,7 +1,7 @@
 ---
 slug: inicialitzar-array
 difficulty: 2.0
-tags: [arrays, types, loops, for-loop]
+tags: [arrays, types, loops]
 ---
 # Inicialitzar array
 

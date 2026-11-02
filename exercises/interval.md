@@ -1,7 +1,7 @@
 ---
 slug: interval
 difficulty: 2.0
-tags: [loops, for-loop, conditionals]
+tags: [loops, conditionals]
 ---
 # Interval
 

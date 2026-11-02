@@ -1,7 +1,7 @@
 ---
 slug: altura-minima
 difficulty: 3.0
-tags: [arrays, loops, for-loop, conditionals, filtering]
+tags: [arrays, loops, conditionals, filtering]
 ---
 # Altura mínima
 

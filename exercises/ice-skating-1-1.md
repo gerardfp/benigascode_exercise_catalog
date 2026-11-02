@@ -1,7 +1,7 @@
 ---
 slug: ice-skating-1-1
 difficulty: 8.0
-tags: [matrices, 2d-arrays, loops]
+tags: [matrices, loops]
 ---
 # Ice skating
 

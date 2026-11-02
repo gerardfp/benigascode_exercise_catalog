@@ -1,7 +1,7 @@
 ---
 slug: rota-el-vector-en-el-elemento-k
 difficulty: 5.0
-tags: [arrays, loops, for-loop, array-rotation]
+tags: [arrays, loops]
 ---
 # Rota el vector en el elemento k
 

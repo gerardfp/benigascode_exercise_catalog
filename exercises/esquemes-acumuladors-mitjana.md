@@ -1,7 +1,7 @@
 ---
 slug: esquemes-acumuladors-mitjana
 difficulty: 3.0
-tags: [arrays, loops, for-loop, operators, arithmetic, accumulators, formatting]
+tags: [arrays, loops, operators, arithmetic, accumulators, formatting]
 ---
 # Acumuladors: mitjana aritmètica
 

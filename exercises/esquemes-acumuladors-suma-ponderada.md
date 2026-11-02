@@ -1,7 +1,7 @@
 ---
 slug: esquemes-acumuladors-suma-ponderada
 difficulty: 2.0
-tags: [arrays, loops, for-loop, operators, arithmetic, accumulators]
+tags: [arrays, loops, operators, arithmetic, accumulators]
 ---
 # Acumuladors: suma ponderada de dos vectors
 

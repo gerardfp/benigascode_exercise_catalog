@@ -1,7 +1,7 @@
 ---
 slug: picos-maximos
 difficulty: 5.0
-tags: [loops, while-loop, sentinel-loop, counters, min-max]
+tags: [loops, sentinel-loop, counters, min-max]
 ---
 # Picos máximos
 

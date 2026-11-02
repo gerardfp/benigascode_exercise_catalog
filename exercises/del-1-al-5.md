@@ -1,7 +1,7 @@
 ---
 slug: del-1-al-5
 difficulty: 5.0
-tags: [loops, while-loop, sentinel-loop, flags, search]
+tags: [loops, sentinel-loop, flags, search]
 ---
 # Del 1 al 5
 

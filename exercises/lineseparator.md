@@ -1,7 +1,7 @@
 ---
 slug: lineseparator
 difficulty: 2.0
-tags: [classes, oop, formatting]
+tags: [formatting, class]
 ---
 # LineSeparator
 

@@ -1,7 +1,7 @@
 ---
 slug: numero-de-divisores
 difficulty: 3.0
-tags: [loops, for-loop, operators, modulo, math, counters]
+tags: [loops, operators, modulo, math, counters]
 ---
 # Número de divisores
 

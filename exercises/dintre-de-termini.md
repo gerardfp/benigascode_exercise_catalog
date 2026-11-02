@@ -1,7 +1,7 @@
 ---
 slug: dintre-de-termini
 difficulty: 2.0
-tags: [conditionals, if-else, operators, relational-operators]
+tags: [conditionals, operators, relational-operators]
 ---
 # Dintre de termini
 

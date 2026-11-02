@@ -1,7 +1,7 @@
 ---
 slug: equation
 difficulty: 3.0
-tags: [classes, oop, math]
+tags: [math, class]
 ---
 # Equation
 

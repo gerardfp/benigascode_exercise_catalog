@@ -1,7 +1,7 @@
 ---
 slug: hello-you
 difficulty: 1.0
-tags: [strings, scanner, io]
+tags: [strings, io]
 ---
 # Hello you
 

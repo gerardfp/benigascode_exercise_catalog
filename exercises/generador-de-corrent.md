@@ -1,7 +1,7 @@
 ---
 slug: generador-de-corrent
 difficulty: 6.0
-tags: [loops, while-loop, counters, accumulators]
+tags: [loops, counters, accumulators]
 ---
 # Generador de corrent
 

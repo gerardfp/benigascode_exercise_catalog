@@ -1,7 +1,7 @@
 ---
 slug: operadores-perdidos
 difficulty: 3.0
-tags: [conditionals, if-else, operators, arithmetic]
+tags: [conditionals, operators, arithmetic]
 ---
 # Operadors perduts
 

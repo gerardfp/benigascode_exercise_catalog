@@ -1,7 +1,7 @@
 ---
 slug: xirtam
 difficulty: 4.0
-tags: [matrices, 2d-arrays, loops, nested-loops, conditionals]
+tags: [matrices, loops, nested-loops, conditionals]
 ---
 # Xirtam
 

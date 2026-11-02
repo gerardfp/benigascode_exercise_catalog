@@ -1,7 +1,7 @@
 ---
 slug: esquemes-mescla-descendent
 difficulty: 6.0
-tags: [arrays, loops, while-loop, merge, two-pointers]
+tags: [arrays, loops, merge, two-pointers]
 ---
 # Mescla: fusió en ordre descendent
 

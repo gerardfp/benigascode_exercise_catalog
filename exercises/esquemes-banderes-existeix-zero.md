@@ -1,7 +1,7 @@
 ---
 slug: esquemes-banderes-existeix-zero
 difficulty: 3.0
-tags: [arrays, loops, for-loop, booleans, flags]
+tags: [arrays, loops, booleans, flags]
 ---
 # Banderes: existència de zero
 
