@@ -164,7 +164,7 @@ void main() {
 29
 ```
 
-### Test private
+### Test
 ```input
 4 4
 . . # .

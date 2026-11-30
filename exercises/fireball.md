@@ -104,7 +104,7 @@ void main() {
 0 0 0
 ```
 
-### Test private
+### Test
 ```input
 5
 100 100 100 100 100

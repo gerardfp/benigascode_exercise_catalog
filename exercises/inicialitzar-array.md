@@ -9,27 +9,15 @@ Incialitza l'array d'enters anomenat `numbers` amb cinc elements `12, 17, 8, 101
 
 Utilitza la plantilla proporcionada.
 
-## Input
-
--
-
-## Output
-
--
-
 ## Plantillas
 
 ```java
-public class Main {
-
-    public static void main(String[] args) {
+void main() {        
+    // inicialitza l'array numbers
+    int[] numbers  
         
-      	// inicialitza l'array numbers
-      	int[] numbers  
-          
-      	for (int i = 0; i < numbers.length; i++) {
-         	System.out.println(numbers[i]); 
-        }
+    for (int i = 0; i < numbers.length; i++) {
+        System.out.println(numbers[i]); 
     }
 }
 ```

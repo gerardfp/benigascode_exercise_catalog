@@ -93,7 +93,7 @@ false
 #### Explanation
 Els dos equips tenen 15 punts, però la diferència de gols de l'equip A és major.
 
-### Test private
+### Test
 ```input
 5 0 10 20 2
 0 15 0 25 8
