@@ -15,7 +15,7 @@ Esbozo del examen de programación en Java
 3. Reservas en el cine
    Recorrer el plano de butacas por filas, de izquierda a derecha, y localizar
    el primer bloque de asientos libres consecutivos donde quepa todo el grupo.
-   Indicar la fila y la butaca inicial, o imprimir SIN SITIO si no hay hueco.
+   Indicar la fila y el intervalo de butacas, o imprimir SIN SITIO si no hay hueco.
 
 4. Atajos de texto (Live Templates)
    Sustituir cada atajo reconocido por su expansión mediante dos arrays
