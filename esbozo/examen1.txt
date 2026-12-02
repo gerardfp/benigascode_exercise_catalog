@@ -4,9 +4,9 @@ Esbozo del examen de programación en Java
 1. Racha de entrenamientos
    A partir de los minutos de entrenamiento de cada día, calcular la racha
    más larga de días consecutivos con al menos 30 minutos de actividad,
-   el total de días activos y la media de minutos de todos los días. Mostrar
+   el total de días activos y la media de minutos por día activo. Mostrar
    también los minutos de cada uno de los tres días consecutivos con mayor
-   suma. En caso de empate, elegir el primer trío.
+   suma de todo el registro, incluidos los días inactivos. En caso de empate, elegir el primer trío.
 
 2. Intercambio de cromos
    Para cada código consultado, contar cuántas copias se pueden intercambiar
