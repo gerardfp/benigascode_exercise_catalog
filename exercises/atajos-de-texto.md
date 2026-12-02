@@ -1,19 +1,32 @@
 ---
 slug: atajos-de-texto
 difficulty: 3.0
-tags: [arrays, strings, sequential-search, boolean, counter]
+tags: [arrays, strings, sequential-search, boolean]
 ---
 # Atajos de texto (Live Templates)
 
-Un editor permite escribir `nxi` para insertar `scanner.nextInt()`. Cada atajo inserta el texto configurado, incluidos sus signos de puntuación. Si una llamada necesita argumentos, el usuario los completa después en el editor. Implementa esta función con dos arrays paralelos de cadenas, uno de atajos y otro de expansiones. Busca cada palabra original de izquierda a derecha hasta encontrar su atajo o agotar la lista. La comparación distingue mayúsculas y minúsculas. Cada palabra se expande como máximo una vez.
+Muchos editores de código tienen atajos que permiten insertar fragmentos de código escribiendo unas pocas letras. Por ejemplo, puedes escribir `fori` y el editor te escribe todo el bucle `for(int i=0; i<n; i++) { ... }`.
+
+Cada atajo inserta un texto preconfigurado.
+
+Dada una serie de atajos y un texto, cambia los atajos del texto por su código correspondiente.
+
+<details>
+<summary>Consejo</summary>
+
+Guarda cada atajo y su expansión en la misma posición de dos arrays paralelos. Para cada palabra del fragmento, busca una coincidencia en el array de atajos con `.equals()`. Si la encuentras, escribe la expansión de esa posición y pasa a la siguiente palabra. Si llegas al final del array, escribe la palabra original.
+
+</details>
 
 ## Entrada
 
-Lee el número de atajos `K`, seguido de `K` pares `atajo expansion`. Tanto el atajo como la expansión son una sola palabra. Los atajos son distintos entre sí. Después lee el número de palabras del fragmento `N` y las `N` palabras.
+Lee el número de atajos `K`, seguido de `K` pares `atajo expansion`. Tanto el atajo como la expansión son **una sola palabra**.
+
+Después lee el número de palabras del fragmento `N` y las `N` palabras.
 
 ## Salida
 
-Imprime el fragmento resultante en una línea, con un espacio entre palabras. Conserva cada palabra que carezca de atajo. En la segunda línea imprime el número de sustituciones realizadas.
+Imprime el fragmento resultante en una línea, con un espacio entre palabras.
 
 ## Solutions
 
@@ -31,14 +44,12 @@ public class Main {
             expansiones[i] = sc.next();
         }
         int palabras = sc.nextInt();
-        int cambios = 0;
         for (int i = 0; i < palabras; i++) {
             String palabra = sc.next();
             boolean encontrado = false;
             for (int j = 0; j < k && !encontrado; j++) {
                 if (atajos[j].equals(palabra)) {
                     palabra = expansiones[j];
-                    cambios++;
                     encontrado = true;
                 }
             }
@@ -48,7 +59,6 @@ public class Main {
             System.out.print(palabra);
         }
         System.out.println();
-        System.out.println(cambios);
     }
 }
 ```
@@ -57,15 +67,28 @@ public class Main {
 
 ### Test
 ```input
-2
+1
+nx scanner.next()
+7
+String palabra = nx ; nx ;
+```
+```output
+String palabra = scanner.next() ; scanner.next() ;
+```
+#### Explanation
+Cada vez que aparece `nx` se cambia por `scanner.next()`.
+
+### Test
+```input
+3
+nx scanner.next()
 nxi scanner.nextInt()
 nxd scanner.nextDouble()
 15
-int unidades = nxi ; double precio = nxd ; int descuento = nxi ;
+String producto = nx ; int unidades = nxi ; double precio = nxd ;
 ```
 ```output
-int unidades = scanner.nextInt() ; double precio = scanner.nextDouble() ; int descuento = scanner.nextInt() ;
-3
+String producto = scanner.next() ; int unidades = scanner.nextInt() ; double precio = scanner.nextDouble() ;
 ```
 
 ### Test
@@ -78,7 +101,6 @@ String nombre = nx ; String resto = nxl ;
 ```
 ```output
 String nombre = scanner.next() ; String resto = scanner.nextLine() ;
-2
 ```
 
 ### Test
@@ -91,7 +113,6 @@ double muestra = rnd ; double mayor = max ;
 ```
 ```output
 double muestra = Math.random() ; double mayor = Math.max() ;
-2
 ```
 
 ### Test
@@ -104,7 +125,6 @@ io ; iol ;
 ```
 ```output
 IO.print() ; IO.println() ;
-2
 ```
 
 ### Test
@@ -117,7 +137,6 @@ double precio = pd ; int cantidad = pi
 ```
 ```output
 double precio = Double.parseDouble() ; int cantidad = Integer.parseInt();
-2
 ```
 
 ### Test
@@ -129,5 +148,4 @@ String NX = "texto";
 ```
 ```output
 String NX = "texto";
-0
 ```

@@ -5,15 +5,17 @@ tags: [arrays, strings, loops, counter]
 ---
 # Intercambio de cromos
 
-En una feria te preguntan qué cromos tienes para cambiar. De cada código quieres conservar un ejemplar. Cada consulta pregunta cuántas copias podrías ofrecer en ese momento. Consultar un código no modifica el álbum.
+En los mercadillos de intercambio de cromos te preguntan qué cromos tienes para cambiar.
+
+Quieres conservar un ejemplar de cada cromo. Para cada cromo por el que te pregunten, responde cuántas copias tienes para cambiar.
 
 ## Entrada
 
-La primera línea contiene el número de cromos `N` y la segunda sus `N` códigos, separados por espacios. Después aparece el número de consultas `Q`, seguido de un código por línea. Los códigos se comparan tal como están escritos.
+La primera línea contiene el número de cromos `N` y la segunda sus `N` códigos, separados por espacios. Después aparece el número de cromos por los que te preguntan `Q`, seguido de un código por línea.
 
 ## Salida
 
-Por cada consulta, imprime en una línea el número de copias disponibles para intercambiar. Si el código falta o solo tienes un ejemplar, imprime `0`.
+Por cada cromo por el que te preguntan, imprime en una línea el número de copias disponibles para intercambiar. Si no tienes ese cromo o solo tienes un ejemplar, imprime `0`.
 
 ## Solutions
 
@@ -77,10 +79,23 @@ Tienes tres ejemplares de A7 y dos de B2. Tras reservar uno de cada, puedes ofre
 
 ### Test
 ```input
+8
+007 007 007 007  008 008 008  009
 2
-007 7
+009
+007
+```
+```output
+0
+3
+```
+
+### Test
+```input
+3
+007 008 009
 2
-7
+009
 007
 ```
 ```output
@@ -99,4 +114,15 @@ R
 ```output
 2
 2
+```
+
+### Test
+```input
+3
+R R R
+1
+X
+```
+```output
+0
 ```

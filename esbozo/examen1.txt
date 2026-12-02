@@ -19,7 +19,7 @@ Esbozo del examen de programación en Java
 
 4. Atajos de texto (Live Templates)
    Sustituir cada atajo reconocido por su expansión mediante dos arrays
-   paralelos. Imprimir el texto resultante y el número de sustituciones.
+   paralelos. Imprimir el fragmento resultante en una línea.
 
 5. Censurar una selección (efecto pixelado)
    Calcular la media entera de los píxeles de un rectángulo y sustituir
