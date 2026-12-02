@@ -1,0 +1,47 @@
+---
+id: "examen1"
+title: "examen1"
+slug: "examen1"
+description: ""
+visibility: "PRIVATE"
+language: "java"
+runtime: "java-21"
+compile:
+  timeout_seconds: 15
+  command: "javac Main.java"
+execution:
+  command: "java Main"
+  memory_limit_mb: 256
+  timeout_seconds: 3
+scoring:
+  total_score: 10
+  mode: "weighted"
+comparator:
+  type: "exact_line_by_line"
+  ignore_trailing_whitespace: true
+items:
+- type: "EXERCISE"
+  id: "racha-de-entrenamientos"
+  position: 1
+  required: true
+  weight: 1.5
+- type: "EXERCISE"
+  id: "intercambio-de-cromos"
+  position: 2
+  required: true
+  weight: 1.5
+- type: "EXERCISE"
+  id: "los-tres-minutos-estrella"
+  position: 3
+  required: true
+  weight: 2.0
+- type: "EXERCISE"
+  id: "la-cuna-publicitaria"
+  position: 4
+  required: true
+  weight: 2.5
+- type: "EXERCISE"
+  id: "reservas-en-el-cine"
+  position: 5
+  required: true
+  weight: 2.5
