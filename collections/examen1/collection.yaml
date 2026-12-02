@@ -36,17 +36,12 @@ items:
   required: true
   weight: 2.5
 - type: "EXERCISE"
-  id: "capitulos-de-un-video"
+  id: "atajos-de-texto"
   position: 4
   required: true
   weight: 2.0
 - type: "EXERCISE"
-  id: "atajos-de-texto"
-  position: 5
-  required: true
-  weight: 2.0
-- type: "EXERCISE"
   id: "censurar-una-seleccion"
-  position: 6
+  position: 5
   required: true
   weight: 2.0

@@ -15,9 +15,16 @@ La primera línea contiene el número de días registrados `N` (al menos tres). 
 
 ## Salida
 
-Imprime una línea con la racha más larga, el total de días activos y la media diaria, en ese orden y separados por espacios. Si no hubo días activos, la racha vale cero. Escribe la media con punto decimal y dos decimales, redondeando hacia arriba si queda justo a mitad.
+Imprime cuatro líneas con este formato:
 
-En una segunda línea, imprime los minutos entrenados en cada uno de los tres días estrella, en orden cronológico y separados por espacios.
+```text
+Racha activa mas larga: X
+Total dias activos: X
+Media diaria: X.XX
+Tres dias estrella: X X X
+```
+
+Si no hubo días activos, la racha vale cero. Escribe la media con punto y dos decimales, redondeando hacia arriba si queda justo a mitad. En la última línea, escribe los minutos de los tres días en orden cronológico.
 
 ## Solutions
 
@@ -54,8 +61,10 @@ public class Main {
                 actual = 0;
             }
         }
-        System.out.printf(Locale.US, "%d %d %.2f%n", mejor, activos, (double) totalMinutos / n);
-        System.out.printf("%d %d %d%n", registro[inicioEstrella],
+        System.out.println("Racha activa mas larga: " + mejor);
+        System.out.println("Total dias activos: " + activos);
+        System.out.printf(Locale.US, "Media diaria: %.2f%n", (double) totalMinutos / n);
+        System.out.printf("Tres dias estrella: %d %d %d%n", registro[inicioEstrella],
                 registro[inicioEstrella + 1], registro[inicioEstrella + 2]);
     }
 }
@@ -79,9 +88,11 @@ def main():
         else:
             actual = 0
     media = (Decimal(total_minutos) / n).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
-    print(mejor, activos, media)
+    print("Racha activa mas larga:", mejor)
+    print("Total dias activos:", activos)
+    print(f"Media diaria: {media:.2f}")
     inicio = max(range(n - 2), key=lambda i: sum(registro[i:i + 3]))
-    print(*registro[inicio:inicio + 3])
+    print("Tres dias estrella:", *registro[inicio:inicio + 3])
 
 
 if __name__ == "__main__":
@@ -96,8 +107,10 @@ if __name__ == "__main__":
 45 30 12 50 30 31 5
 ```
 ```output
-3 5 29.00
-50 30 31
+Racha activa mas larga: 3
+Total dias activos: 5
+Media diaria: 29.00
+Tres dias estrella: 50 30 31
 ```
 #### Explanation
 Los días cuarto, quinto y sexto forman la racha más larga. También fueron activos los dos primeros días. En total se entrenaron 203 minutos en 7 días, una media de 29,00. El trío de 50, 30 y 31 minutos suma 111, el mayor total de tres días consecutivos.
@@ -108,8 +121,10 @@ Los días cuarto, quinto y sexto forman la racha más larga. También fueron act
 29 0 15
 ```
 ```output
-0 0 14.67
-29 0 15
+Racha activa mas larga: 0
+Total dias activos: 0
+Media diaria: 14.67
+Tres dias estrella: 29 0 15
 ```
 
 ### Test
@@ -118,8 +133,10 @@ Los días cuarto, quinto y sexto forman la racha más larga. También fueron act
 10 30 30 30
 ```
 ```output
-3 3 25.00
-30 30 30
+Racha activa mas larga: 3
+Total dias activos: 3
+Media diaria: 25.00
+Tres dias estrella: 30 30 30
 ```
 
 ### Test
@@ -128,8 +145,10 @@ Los días cuarto, quinto y sexto forman la racha más larga. También fueron act
 0 0 0 0 0 0 0 1
 ```
 ```output
-0 0 0.13
-0 0 1
+Racha activa mas larga: 0
+Total dias activos: 0
+Media diaria: 0.13
+Tres dias estrella: 0 0 1
 ```
 
 ### Test
@@ -138,8 +157,10 @@ Los días cuarto, quinto y sexto forman la racha más larga. También fueron act
 10 20 30 10
 ```
 ```output
-1 1 17.50
-10 20 30
+Racha activa mas larga: 1
+Total dias activos: 1
+Media diaria: 17.50
+Tres dias estrella: 10 20 30
 ```
 #### Explanation
 Los dos tríos suman 60 minutos. Se muestra el primero.

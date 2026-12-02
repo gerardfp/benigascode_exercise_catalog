@@ -5,11 +5,11 @@ tags: [arrays, strings, sequential-search, boolean, counter]
 ---
 # Atajos de texto (Live Templates)
 
-Un editor permite escribir `sout` para insertar `System.out.println()`. Implementa esta función con dos arrays paralelos de cadenas, uno de atajos y otro de expansiones. Busca cada palabra original de izquierda a derecha hasta encontrar su atajo o agotar la lista. La comparación distingue mayúsculas y minúsculas. Cada palabra se expande como máximo una vez.
+Un editor permite escribir `nxi` para insertar `scanner.nextInt()`. Cada atajo inserta el texto configurado, incluidos sus signos de puntuación. Si una llamada necesita argumentos, el usuario los completa después en el editor. Implementa esta función con dos arrays paralelos de cadenas, uno de atajos y otro de expansiones. Busca cada palabra original de izquierda a derecha hasta encontrar su atajo o agotar la lista. La comparación distingue mayúsculas y minúsculas. Cada palabra se expande como máximo una vez.
 
 ## Entrada
 
-Lee el número de atajos `K`, seguido de `K` pares `atajo expansion`. Cada elemento del par es una sola palabra y los atajos son distintos. Después lee el número de palabras del fragmento `N` y las `N` palabras.
+Lee el número de atajos `K`, seguido de `K` pares `atajo expansion`. Tanto el atajo como la expansión son una sola palabra. Los atajos son distintos entre sí. Después lee el número de palabras del fragmento `N` y las `N` palabras.
 
 ## Salida
 
@@ -58,36 +58,76 @@ public class Main {
 ### Test
 ```input
 2
-sout System.out.println()
-psvm main
-5
-psvm sout SOUT fin sout
+nxi scanner.nextInt()
+nxd scanner.nextDouble()
+15
+int unidades = nxi ; double precio = nxd ; int descuento = nxi ;
 ```
 ```output
-main System.out.println() SOUT fin System.out.println()
+int unidades = scanner.nextInt() ; double precio = scanner.nextDouble() ; int descuento = scanner.nextInt() ;
 3
 ```
 
 ### Test
 ```input
 2
-a b
-b c
-3
-a b a
+nx scanner.next()
+nxl scanner.nextLine()
+10
+String nombre = nx ; String resto = nxl ;
 ```
 ```output
-b c b
-3
+String nombre = scanner.next() ; String resto = scanner.nextLine() ;
+2
 ```
 
 ### Test
 ```input
-0
 2
-hola mundo
+rnd Math.random()
+max Math.max()
+10
+double muestra = rnd ; double mayor = max ;
 ```
 ```output
-hola mundo
+double muestra = Math.random() ; double mayor = Math.max() ;
+2
+```
+
+### Test
+```input
+2
+io IO.print()
+iol IO.println()
+4
+io ; iol ;
+```
+```output
+IO.print() ; IO.println() ;
+2
+```
+
+### Test
+```input
+2
+pd Double.parseDouble()
+pi Integer.parseInt();
+9
+double precio = pd ; int cantidad = pi
+```
+```output
+double precio = Double.parseDouble() ; int cantidad = Integer.parseInt();
+2
+```
+
+### Test
+```input
+1
+nx scanner.next()
+4
+String NX = "texto";
+```
+```output
+String NX = "texto";
 0
 ```

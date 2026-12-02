@@ -1,5 +1,5 @@
 Esbozo del examen de programación en Java
-Preselección: 6 candidatos para un examen de 5 ejercicios en 2 horas.
+5 ejercicios · Duración: 2 horas.
 
 1. Racha de entrenamientos
    A partir de los minutos de entrenamiento de cada día, calcular la racha
@@ -17,14 +17,10 @@ Preselección: 6 candidatos para un examen de 5 ejercicios en 2 horas.
    el primer bloque de asientos libres consecutivos donde quepa todo el grupo.
    Indicar la fila y la butaca inicial, o imprimir SIN SITIO si no hay hueco.
 
-4. Capítulos de un vídeo
-   Generar el índice de capítulos a partir de sus títulos y duraciones.
-   Mostrar el minuto y segundo de inicio de cada capítulo y la duración total.
-
-5. Atajos de texto (Live Templates)
+4. Atajos de texto (Live Templates)
    Sustituir cada atajo reconocido por su expansión mediante dos arrays
    paralelos. Imprimir el texto resultante y el número de sustituciones.
 
-6. Censurar una selección (efecto pixelado)
+5. Censurar una selección (efecto pixelado)
    Calcular la media entera de los píxeles de un rectángulo y sustituir
    por ella los valores de la selección en la propia matriz de la imagen.
