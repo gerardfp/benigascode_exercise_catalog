@@ -89,6 +89,15 @@ Lee la altura `H`, la anchura `W` y las `H` filas de `W` intensidades. A continu
 
 Imprime la imagen completa, con una fila por línea y un espacio entre valores. Descarta la parte decimal de la media y conserva las intensidades originales fuera de la selección.
 
+## Plantillas
+
+```java
+void main() {
+    Scanner sc = new Scanner(System.in);
+
+}
+```
+
 ## Solutions
 
 ```java

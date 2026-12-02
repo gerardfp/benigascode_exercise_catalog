@@ -5,9 +5,15 @@ tags: [loops, counter, maximum, accumulator, arrays, sliding-window]
 ---
 # Racha de entrenamientos
 
-Tu reloj registra cuántos minutos entrenas cada día. Un día cuenta como activo si entrenas al menos 30 minutos. El reloj muestra tres métricas: tu racha más larga de días activos consecutivos, el número total de días activos y la media de minutos por día activo. Para calcularla, suma los minutos de los días activos y divide entre el número de días activos.
+Tu reloj registra cuántos minutos entrenas cada día. 
 
-El reloj también destaca tus **tres días estrella**: son los tres días consecutivos que suman más minutos de entrenamiento en **todo el registro**. Un trío puede incluir días activos, días inactivos o ambos. Si varios tríos suman lo mismo que el mejor, elige el primero en orden cronológico.
+El reloj muestra tres métricas de **días activos** (son los días en que entrenas al menos 30 minutos): 
+
+- tu racha más larga de días activos consecutivos
+- el número total de días activos
+- la media de minutos por día activo. *Para calcularla, suma los minutos de los días activos y divide entre el número de días activos*.
+
+El reloj también destaca tus **tres días estrella**: son los tres días consecutivos que suman más minutos de entrenamiento en **todo el registro**, es decir, que pueden ser tanto días activos como inactivos. *Si varios tríos suman lo mismo que el mejor, elige el primero en orden cronológico*.
 
 ## Entrada
 
@@ -25,6 +31,21 @@ Tres dias estrella: X X X
 ```
 
 Si no hubo días activos, la racha vale cero y la media se muestra como `0.00`. Escribe la media con punto y dos decimales, redondeando hacia arriba si queda justo a mitad. En la última línea, escribe los minutos de los tres días en orden cronológico.
+
+## Plantillas
+
+```java
+void main() {
+    Scanner sc = new Scanner(System.in);
+
+
+    // sustituye 'x' por las variables que haya que imprimir 
+    IO.println("Racha activa mas larga: %d".formatted(x));
+    IO.println("Total dias activos: %d".formatted(x));
+    IO.println("Media diaria: %.2f".formatted(x));
+    IO.println("Tres dias estrella: %d %d %d".formatted(x, x, x)); 
+}
+```
 
 ## Solutions
 
@@ -114,7 +135,13 @@ Media diaria: 37.20
 Tres dias estrella: 50 30 31
 ```
 #### Explanation
-Los días cuarto, quinto y sexto forman la racha más larga. También fueron activos los dos primeros días. Los cinco días activos suman 186 minutos, por lo que su media es 37,20. El trío de 50, 30 y 31 minutos suma 111, el mayor total de tres días consecutivos.
+Los días cuarto, quinto y sexto forman la racha más larga (50 30 31). 
+
+También fueron activos los dos primeros días (45 30). 
+
+Los cinco días activos suman 186 minutos, por lo que su media es 37.20. 
+
+El trío de 50, 30 y 31 minutos suma 111, el mayor total de tres días consecutivos.
 
 ### Test
 ```input

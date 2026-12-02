@@ -52,6 +52,15 @@ La primera línea contiene el número de filas `F` y el número de butacas por f
 
 Imprime `Fila: F` en la primera línea y `Butacas: A a B` en la segunda. `A` y `B` son la primera y la última butaca del bloque, ambas incluidas. La numeración de filas y butacas empieza en `1`. Si el grupo no cabe en ninguna fila, imprime `SIN SITIO`.
 
+## Plantillas
+
+```java
+void main() {
+    Scanner sc = new Scanner(System.in);
+
+}
+```
+
 ## Solutions
 
 ```java

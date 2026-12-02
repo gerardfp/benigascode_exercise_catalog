@@ -28,6 +28,15 @@ Después lee el número de palabras del fragmento `N` y las `N` palabras.
 
 Imprime el fragmento resultante en una línea, con un espacio entre palabras.
 
+## Plantillas
+
+```java
+void main() {
+    Scanner sc = new Scanner(System.in);
+
+}
+```
+
 ## Solutions
 
 ```java

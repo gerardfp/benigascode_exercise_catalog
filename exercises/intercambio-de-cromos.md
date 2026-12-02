@@ -17,6 +17,15 @@ La primera línea contiene el número de cromos `N` y la segunda sus `N` código
 
 Por cada cromo por el que te preguntan, imprime en una línea el número de copias disponibles para intercambiar. Si no tienes ese cromo o solo tienes un ejemplar, imprime `0`.
 
+## Plantillas
+
+```java
+void main() {
+    Scanner sc = new Scanner(System.in);
+
+}
+```
+
 ## Solutions
 
 ```java
@@ -75,7 +84,12 @@ B2
 1
 ```
 #### Explanation
-Tienes tres ejemplares de A7 y dos de B2. Tras reservar uno de cada, puedes ofrecer dos y uno, respectivamente.
+``` 
+2  <- Tienes tres ejemplares de A7, solo puedes cambiar 2
+0  <- Solo tienes un ejemplar de C1, no puedes cambiar ninguno
+0  <- No tienes ningun ejemplar de X9
+1  <- Tienes dos ejemplares de B2, solo puedes cambiar 1
+```
 
 ### Test
 ```input
@@ -88,6 +102,11 @@ Tienes tres ejemplares de A7 y dos de B2. Tras reservar uno de cada, puedes ofre
 ```output
 0
 3
+```
+#### Explanation
+``` 
+0  <- Del 009 solo tienes 1
+3  <- Del 007 tienes 4 ejemplares
 ```
 
 ### Test
