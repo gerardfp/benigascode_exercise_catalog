@@ -1,6 +1,6 @@
 ---
 slug: atajos-de-texto
-difficulty: 3.0
+difficulty: 3.5
 tags: [arrays, strings, sequential-search, boolean]
 ---
 # Atajos de texto (Live Templates)
@@ -55,19 +55,13 @@ public class Main {
         int palabras = sc.nextInt();
         for (int i = 0; i < palabras; i++) {
             String palabra = sc.next();
-            boolean encontrado = false;
-            for (int j = 0; j < k && !encontrado; j++) {
+            for (int j = 0; j < k; j++) {
                 if (atajos[j].equals(palabra)) {
                     palabra = expansiones[j];
-                    encontrado = true;
                 }
             }
-            if (i > 0) {
-                System.out.print(" ");
-            }
-            System.out.print(palabra);
+            System.out.print(palabra +" ");
         }
-        System.out.println();
     }
 }
 ```

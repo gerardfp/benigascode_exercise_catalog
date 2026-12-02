@@ -1,6 +1,6 @@
 ---
 slug: reservas-en-el-cine
-difficulty: 4.5
+difficulty: 4.0
 tags: [matrices, strings, nested-loops, sequential-search]
 ---
 # Reservas en el cine

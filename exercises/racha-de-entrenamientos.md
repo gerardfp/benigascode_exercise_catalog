@@ -1,6 +1,6 @@
 ---
 slug: racha-de-entrenamientos
-difficulty: 2.0
+difficulty: 5.0
 tags: [loops, counter, maximum, accumulator, arrays, sliding-window]
 ---
 # Racha de entrenamientos
