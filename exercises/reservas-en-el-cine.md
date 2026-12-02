@@ -9,7 +9,7 @@ Un grupo quiere sentarse junto en una misma fila del cine. La taquilla revisa la
 
 ## Entrada
 
-La primera línea contiene las filas `F`, las butacas por fila `C` y el número de personas `G`. Siguen `F` líneas de `C` caracteres sin espacios. Un punto (`.`) indica una butaca libre y una `X`, una ocupada.
+La primera línea contiene el número de filas `F` y el número de butacas por fila `C`. A continuación vienen `F` filas de `C` símbolos separados por un espacio. Un punto (`.`) indica una butaca libre y una `X`, una ocupada. La última línea contiene el número de personas del grupo `G`.
 
 ## Salida
 
@@ -25,13 +25,17 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         int filas = sc.nextInt();
         int columnas = sc.nextInt();
+        String[][] plano = new String[filas][columnas];
+        for (int f = 0; f < filas; f++) {
+            for (int c = 0; c < columnas; c++) {
+                plano[f][c] = sc.next();
+            }
+        }
         int grupo = sc.nextInt();
-        String[] plano = new String[filas];
-        for (int f = 0; f < filas; f++) plano[f] = sc.next();
         for (int f = 0; f < filas; f++) {
             int libres = 0;
             for (int c = 0; c < columnas; c++) {
-                libres = plano[f].charAt(c) == '.' ? libres + 1 : 0;
+                libres = plano[f][c].equals(".") ? libres + 1 : 0;
                 if (libres == grupo) {
                     System.out.println((f + 1) + " " + (c - grupo + 2));
                     return;
@@ -45,8 +49,9 @@ public class Main {
 
 ```python
 def main():
-    filas, columnas, grupo = map(int, input().split())
-    plano = [input() for _ in range(filas)]
+    filas, columnas = map(int, input().split())
+    plano = [input().split() for _ in range(filas)]
+    grupo = int(input())
     for fila, butacas in enumerate(plano, start=1):
         libres = 0
         for columna, butaca in enumerate(butacas, start=1):
@@ -65,10 +70,11 @@ if __name__ == "__main__":
 
 ### Test
 ```input
-3 6 3
-..X..X
-X....X
-......
+3 6
+. . X . . X
+X . . . . X
+. . . . . .
+3
 ```
 ```output
 2 2
@@ -78,9 +84,10 @@ La primera fila solo tiene parejas de butacas libres. En la segunda, el grupo pu
 
 ### Test
 ```input
-2 4 3
-XX..
-..XX
+2 4
+X X . .
+. . X X
+3
 ```
 ```output
 SIN SITIO
@@ -88,8 +95,9 @@ SIN SITIO
 
 ### Test
 ```input
-1 6 2
-..X...
+1 6
+. . X . . .
+2
 ```
 ```output
 1 1
@@ -97,9 +105,10 @@ SIN SITIO
 
 ### Test
 ```input
-2 4 3
-XXXX
-X...
+2 4
+X X X X
+X . . .
+3
 ```
 ```output
 2 2

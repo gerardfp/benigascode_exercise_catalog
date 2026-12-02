@@ -31,42 +31,22 @@ items:
   required: true
   weight: 1.5
 - type: "EXERCISE"
-  id: "los-tres-minutos-estrella"
+  id: "reservas-en-el-cine"
   position: 3
   required: true
-  weight: 2.0
-- type: "EXERCISE"
-  id: "la-cuna-publicitaria"
-  position: 4
-  required: true
   weight: 2.5
-- type: "EXERCISE"
-  id: "reservas-en-el-cine"
-  position: 5
-  required: true
-  weight: 2.5
-- type: "EXERCISE"
-  id: "bateria-en-ruta"
-  position: 6
-  required: true
-  weight: 1.5
 - type: "EXERCISE"
   id: "capitulos-de-un-video"
-  position: 7
+  position: 4
   required: true
   weight: 2.0
 - type: "EXERCISE"
   id: "atajos-de-texto"
-  position: 8
+  position: 5
   required: true
   weight: 2.0
 - type: "EXERCISE"
   id: "censurar-una-seleccion"
-  position: 9
+  position: 6
   required: true
   weight: 2.0
-- type: "EXERCISE"
-  id: "consumo-electrico-por-franjas"
-  position: 10
-  required: true
-  weight: 2.5
