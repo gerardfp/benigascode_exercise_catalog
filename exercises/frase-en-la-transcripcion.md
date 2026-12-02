@@ -1,7 +1,7 @@
 ---
 slug: frase-en-la-transcripcion
 difficulty: 4.0
-tags: [arrays, strings, loops, nested-loops, busqueda]
+tags: [arrays, strings, loops, nested-loops, search]
 ---
 # Una frase en la transcripción
 

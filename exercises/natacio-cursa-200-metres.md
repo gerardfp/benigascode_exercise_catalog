@@ -1,7 +1,7 @@
 ---
 slug: natacio-cursa-200-metres
 difficulty: 5.0
-tags: [arrays, matrices, loops, simulation]
+tags: [arrays, matrices, loops]
 ---
 # Natació: la cursa dels 200 metres
 

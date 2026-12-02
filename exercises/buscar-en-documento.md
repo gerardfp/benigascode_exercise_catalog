@@ -1,7 +1,7 @@
 ---
 slug: buscar-en-documento
 difficulty: 4.5
-tags: [arrays, strings, char, loops, nested-loops, pattern-search, counter, scanner]
+tags: [arrays, strings, char, loops, nested-loops, scanner, counters]
 ---
 # Buscar en un documento
 

@@ -1,7 +1,7 @@
 ---
 slug: hacker-control-de-acceso
 difficulty: 3.0
-tags: [conditionals, nested-conditionals, strings, logical-operators, scanner]
+tags: [conditionals, strings, logical-operators, scanner]
 ---
 # Hacker: acceso al laboratorio
 

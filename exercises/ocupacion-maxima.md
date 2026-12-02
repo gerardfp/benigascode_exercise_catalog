@@ -1,7 +1,7 @@
 ---
 slug: ocupacion-maxima
 difficulty: 2.0
-tags: [loops, accumulator, maximum, conditionals, scanner]
+tags: [loops, conditionals, scanner, accumulators, min-max]
 ---
 # Control de aforo
 

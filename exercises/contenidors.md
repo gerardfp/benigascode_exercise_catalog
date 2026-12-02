@@ -1,7 +1,7 @@
 ---
 slug: contenidors
 difficulty: 5.0
-tags: [strings, conditionals, state-machine]
+tags: [strings, conditionals]
 ---
 # Contenidors
 

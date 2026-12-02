@@ -1,7 +1,7 @@
 ---
 slug: numeros-fora-de-lloc
 difficulty: 2.0
-tags: [loops, nested-loops, counter, conditionals, scanner]
+tags: [loops, nested-loops, conditionals, scanner, counters]
 ---
 # Números fora de lloc
 

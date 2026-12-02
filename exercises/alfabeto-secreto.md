@@ -1,7 +1,7 @@
 ---
 slug: alfabeto-secreto
 difficulty: 4.0
-tags: [arrays, strings, loops, nested-loops, sequential-search, scanner]
+tags: [arrays, strings, loops, nested-loops, scanner, search]
 ---
 # El alfabeto secreto
 

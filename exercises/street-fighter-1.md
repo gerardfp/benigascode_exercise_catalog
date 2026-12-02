@@ -1,7 +1,7 @@
 ---
 slug: street-fighter-1
 difficulty: 7.0
-tags: [loops, conditionals, switch, state-machine]
+tags: [loops, conditionals, switch]
 ---
 # Street Fighter
 

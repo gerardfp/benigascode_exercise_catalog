@@ -1,7 +1,7 @@
 ---
 slug: coleccion-de-vinilos
 difficulty: 2.5
-tags: [arrays, strings, loops, sequential-search, boolean, scanner]
+tags: [arrays, strings, loops, scanner, booleans, search]
 ---
 # La colección de vinilos
 

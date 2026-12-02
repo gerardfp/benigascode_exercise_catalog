@@ -1,7 +1,7 @@
 ---
 slug: suma-alrededor-del-pivote
 difficulty: 4.0
-tags: [arrays, loops, sequential-search, scanner]
+tags: [arrays, loops, scanner, search]
 ---
 # Suma alrededor del pivote
 

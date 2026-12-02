@@ -1,7 +1,7 @@
 ---
 slug: reverse-string
 difficulty: 3.0
-tags: [strings, loops, reverse]
+tags: [strings, loops]
 ---
 # Reverse String
 

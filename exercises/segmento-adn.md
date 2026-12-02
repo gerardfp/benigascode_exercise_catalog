@@ -1,7 +1,7 @@
 ---
 slug: segmento-adn
 difficulty: 5.0
-tags: [arrays, strings, loops, nested-loops, pattern-search, scanner]
+tags: [arrays, strings, loops, nested-loops, scanner]
 ---
 # Buscando genes en el ADN
 

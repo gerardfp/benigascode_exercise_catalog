@@ -1,7 +1,7 @@
 ---
 slug: maquina-de-vending
 difficulty: 7.0
-tags: [loops, conditionals, state-machine]
+tags: [loops, conditionals]
 ---
 # Màquina de vending
 

@@ -1,7 +1,7 @@
 ---
 slug: calendari-cal
 difficulty: 3.0
-tags: [loops, conditionals, modulo, formatted-output, scanner]
+tags: [loops, conditionals, modulo, scanner, formatting]
 ---
 # La comanda cal
 

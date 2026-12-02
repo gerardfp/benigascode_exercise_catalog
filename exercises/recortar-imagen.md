@@ -1,7 +1,7 @@
 ---
 slug: recortar-imagen
 difficulty: 3.0
-tags: [arrays, matrices, loops, nested-loops, coordinates, scanner]
+tags: [arrays, matrices, loops, nested-loops, scanner]
 ---
 # Recortando imágenes
 

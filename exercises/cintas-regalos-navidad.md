@@ -1,7 +1,7 @@
 ---
 slug: cintas-regalos-navidad
 difficulty: 1.0
-tags: [operadores]
+tags: [operators]
 ---
 # Envolviendo regalos de Navidad
 

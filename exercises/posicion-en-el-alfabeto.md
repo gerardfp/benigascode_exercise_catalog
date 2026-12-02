@@ -1,7 +1,7 @@
 ---
 slug: posicion-en-el-alfabeto
 difficulty: 3.0
-tags: [strings, loops, char-arithmetic, casting]
+tags: [strings, loops, casting, char]
 ---
 # Posició a l'alfabet
 

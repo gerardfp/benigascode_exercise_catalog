@@ -1,7 +1,7 @@
 ---
 slug: suma-digitos
 difficulty: 3.0
-tags: [strings, loops, char-arithmetic, accumulators]
+tags: [strings, loops, accumulators, char]
 ---
 # Suma dígitos
 

@@ -1,0 +1,77 @@
+---
+id: "simulacion-examen"
+title: "Simulacion examen"
+slug: "simulacion-examen"
+description: ""
+visibility: "PUBLIC"
+language: "java"
+runtime: "java-21"
+compile:
+  timeout_seconds: 15
+  command: "javac Main.java"
+execution:
+  command: "java Main"
+  memory_limit_mb: 256
+  timeout_seconds: 3
+scoring:
+  total_score: 100
+  mode: "weighted"
+comparator:
+  type: "exact_line_by_line"
+  ignore_trailing_whitespace: true
+items:
+- type: "EXERCISE"
+  id: "ajuste-de-texto"
+  position: 1
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "buscar-en-documento"
+  position: 2
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "ocupacion-maxima"
+  position: 3
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "calendari-cal"
+  position: 4
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "noche-electoral"
+  position: 5
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "numeros-fora-de-lloc"
+  position: 6
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "recortar-imagen"
+  position: 7
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "tabla-html"
+  position: 8
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "transponer-tabla"
+  position: 9
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "escala-de-paraules"
+  position: 10
+  required: true
+  weight: 1.0
+- type: "EXERCISE"
+  id: "taula-numeros-consecutius"
+  position: 11
+  required: true
+  weight: 1.0

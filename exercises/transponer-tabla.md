@@ -1,7 +1,7 @@
 ---
 slug: transponer-tabla
 difficulty: 3.0
-tags: [arrays, loops, data-types, parallel-arrays, scanner]
+tags: [arrays, loops, scanner]
 ---
 # Transponer una tabla
 

@@ -1,7 +1,7 @@
 ---
 slug: sistema-autenticacion
 difficulty: 3.0
-tags: [arrays, strings, loops, conditionals, sequential-search, scanner]
+tags: [arrays, strings, loops, conditionals, scanner, search]
 ---
 # Sistema de autenticación
 

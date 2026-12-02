@@ -1,7 +1,7 @@
 ---
 slug: light-cycles
 difficulty: 6.0
-tags: [arrays, matrices, loops, simulation, scanner]
+tags: [arrays, matrices, loops, scanner]
 ---
 # Light Cycles
 

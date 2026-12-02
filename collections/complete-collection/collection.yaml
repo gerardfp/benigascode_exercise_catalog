@@ -11,11 +11,11 @@ compile:
   command: "javac Main.java"
 execution:
   command: "java Main"
-  timeout_seconds: 3
   memory_limit_mb: 256
+  timeout_seconds: 3
 scoring:
-  mode: "weighted"
   total_score: 100
+  mode: "weighted"
 comparator:
   type: "exact_line_by_line"
   ignore_trailing_whitespace: true
@@ -716,907 +716,907 @@ items:
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ice-skating-1-1"
+  id: "iguales-al-ultimo"
   position: 140
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "iguales-al-ultimo"
+  id: "impresora-matricial"
   position: 141
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "impresora-matricial"
+  id: "informe-de-vendes"
   position: 142
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "informe-de-vendes"
+  id: "inicialitzar-array"
   position: 143
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "inicialitzar-array"
+  id: "inode-flags"
   position: 144
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "inode-flags"
+  id: "interval"
   position: 145
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "interval"
+  id: "inventari"
   position: 146
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "inventari"
+  id: "inventari-en-ordre"
   position: 147
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "inventari-en-ordre"
+  id: "join"
   position: 148
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "join"
+  id: "joc-de-pistes"
   position: 149
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "joc-de-pistes"
+  id: "jota-amb-asteriscs"
   position: 150
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "jota-amb-asteriscs"
+  id: "jump-jump"
   position: 151
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "jump-jump"
+  id: "just-a-lanella"
   position: 152
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "just-a-lanella"
+  id: "el-ultimo-que-sume"
   position: 153
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "el-ultimo-que-sume"
+  id: "la-mida-dun-cargol"
   position: 154
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "la-mida-dun-cargol"
+  id: "les-quatre-estacions"
   position: 155
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "les-quatre-estacions"
+  id: "lipograma"
   position: 156
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "lipograma"
+  id: "lletres-scrabble"
   position: 157
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "lletres-scrabble"
+  id: "prestatgeries"
   position: 158
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "prestatgeries"
+  id: "lliga-de-futbol"
   position: 159
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "lliga-de-futbol"
+  id: "llista-despera"
   position: 160
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "llista-despera"
+  id: "llums-apagades"
   position: 161
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "llums-apagades"
+  id: "los-primos-del-pueblo"
   position: 162
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "los-primos-del-pueblo"
+  id: "linia-de-punts"
   position: 163
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "linia-de-punts"
+  id: "major-dedat"
   position: 164
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "major-dedat"
+  id: "matrix-arrays"
   position: 165
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "matrix-arrays"
+  id: "maze"
   position: 166
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "maze"
+  id: "media-truncada"
   position: 167
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "media-truncada"
+  id: "mezcla-de-secuencias"
   position: 168
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "mezcla-de-secuencias"
+  id: "esquemes-mescla-diferencia"
   position: 169
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-mescla-diferencia"
+  id: "esquemes-mescla-dos-arrays"
   position: 170
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-mescla-dos-arrays"
+  id: "esquemes-mescla-descendent"
   position: 171
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-mescla-descendent"
+  id: "esquemes-mescla-interseccio"
   position: 172
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-mescla-interseccio"
+  id: "esquemes-mescla-sense-duplicats"
   position: 173
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-mescla-sense-duplicats"
+  id: "metro-circular"
   position: 174
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "metro-circular"
+  id: "mitjana-de-vendes"
   position: 175
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "mitjana-de-vendes"
+  id: "multi-armed-bandit"
   position: 176
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "multi-armed-bandit"
+  id: "maquina-de-vending"
   position: 177
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "maquina-de-vending"
+  id: "maxima-puntuacio"
   position: 178
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "maxima-puntuacio"
+  id: "nearest-neighbour-interpolation"
   position: 179
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "nearest-neighbour-interpolation"
+  id: "new-array"
   position: 180
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "new-array"
+  id: "noms-correctes"
   position: 181
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "noms-correctes"
+  id: "nota-mitjana"
   position: 182
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "nota-mitjana"
+  id: "notacio-algebraica-als-escacs"
   position: 183
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "notacio-algebraica-als-escacs"
+  id: "notacio-vectorial"
   position: 184
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "notacio-vectorial"
+  id: "numero-de-divisores"
   position: 185
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "numero-de-divisores"
+  id: "numero-de-incrementos"
   position: 186
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "numero-de-incrementos"
+  id: "OXO"
   position: 187
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "OXO"
+  id: "tres-en-raya"
   position: 188
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tres-en-raya"
+  id: "operadores-perdidos"
   position: 189
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "operadores-perdidos"
+  id: "orden-en-la-cola"
   position: 190
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "orden-en-la-cola"
+  id: "esquemes-ordenacio-intercanvis"
   position: 191
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-ordenacio-intercanvis"
+  id: "esquemes-ordenacio-insercio"
   position: 192
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-ordenacio-insercio"
+  id: "esquemes-ordenacio-bombolla"
   position: 193
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-ordenacio-bombolla"
+  id: "esquemes-ordenacio-descendent"
   position: 194
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-ordenacio-descendent"
+  id: "esquemes-ordenacio-seleccio"
   position: 195
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "esquemes-ordenacio-seleccio"
+  id: "ordenar-numeros"
   position: 196
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ordenar-numeros"
+  id: "ordenar-secuencia"
   position: 197
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ordenar-secuencia"
+  id: "organitzant-el-magatzem"
   position: 198
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "organitzant-el-magatzem"
+  id: "outline"
   position: 199
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "outline"
+  id: "paella"
   position: 200
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "paella"
+  id: "palindrom"
   position: 201
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "palindrom"
+  id: "palindromo-3-1"
   position: 202
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "palindromo-3-1"
+  id: "pangrama"
   position: 203
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "pangrama"
+  id: "maquina-parada"
   position: 204
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "maquina-parada"
+  id: "pares-o-nones"
   position: 205
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "pares-o-nones"
+  id: "secuencias-rotativas"
   position: 206
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "secuencias-rotativas"
+  id: "paritat-raid"
   position: 207
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "paritat-raid"
+  id: "parentesis-1"
   position: 208
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "parentesis-1"
+  id: "passar-llista"
   position: 209
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "passar-llista"
+  id: "permisos-octals-unix"
   position: 210
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "permisos-octals-unix"
+  id: "permisos-rwx-unix"
   position: 211
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "permisos-rwx-unix"
+  id: "perimetre-dun-rectangle"
   position: 212
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "perimetre-dun-rectangle"
+  id: "picos-maximos"
   position: 213
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "picos-maximos"
+  id: "picos-maximos-y-minimos"
   position: 214
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "picos-maximos-y-minimos"
+  id: "pics-i-valls"
   position: 215
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "pics-i-valls"
+  id: "piedra-papel-tijera"
   position: 216
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "piedra-papel-tijera"
+  id: "piramide-lego"
   position: 217
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "piramide-lego"
+  id: "piramides-de-llumins"
   position: 218
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "piramides-de-llumins"
+  id: "porter-de-discoteca"
   position: 219
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "porter-de-discoteca"
+  id: "posicion-en-el-alfabeto"
   position: 220
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "posicion-en-el-alfabeto"
+  id: "posicion-de-una-letra"
   position: 221
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "posicion-de-una-letra"
+  id: "precision-mecanografica"
   position: 222
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "precision-mecanografica"
+  id: "preu-de-lentrada"
   position: 223
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "preu-de-lentrada"
+  id: "preu-del-ferrocarril"
   position: 224
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "preu-del-ferrocarril"
+  id: "ete1"
   position: 225
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ete1"
+  id: "primeros-iguales-a-ultimos"
   position: 226
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "primeros-iguales-a-ultimos"
+  id: "prova-mecanografica"
   position: 227
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "prova-mecanografica"
+  id: "quatre-iguals-seguits"
   position: 228
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "quatre-iguals-seguits"
+  id: "randomsix"
   position: 229
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "randomsix"
+  id: "reaccio-en-cadena"
   position: 230
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "reaccio-en-cadena"
+  id: "rellotge-de-manilles"
   position: 231
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "rellotge-de-manilles"
+  id: "repeat-x"
   position: 232
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "repeat-x"
+  id: "recursive-reverse-string"
   position: 233
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "recursive-reverse-string"
+  id: "reverse-string"
   position: 234
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "reverse-string"
+  id: "robot-simulator-rla"
   position: 235
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "robot-simulator-rla"
+  id: "rota-el-vector-en-el-elemento-k"
   position: 236
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "rota-el-vector-en-el-elemento-k"
+  id: "select"
   position: 237
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "select"
+  id: "salari"
   position: 238
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "salari"
+  id: "saluda-en-diferents-llenguatges"
   position: 239
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "saluda-en-diferents-llenguatges"
+  id: "scrabble"
   position: 240
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "scrabble"
+  id: "scrollbar"
   position: 241
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "scrollbar"
+  id: "secret-handshake"
   position: 242
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "secret-handshake"
+  id: "separar-los-pares-de-los-impares"
   position: 243
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "separar-los-pares-de-los-impares"
+  id: "separar-los-grandes-de-los-pequenos"
   position: 244
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "separar-los-grandes-de-los-pequenos"
+  id: "show-line-numbers"
   position: 245
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "show-line-numbers"
+  id: "simcity"
   position: 246
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "simcity"
+  id: "sobren-ous"
   position: 247
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sobren-ous"
+  id: "sopa-de-lletres"
   position: 248
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sopa-de-lletres"
+  id: "recompte"
   position: 249
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "recompte"
+  id: "space-invaders"
   position: 250
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "space-invaders"
+  id: "sprite-flip"
   position: 251
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sprite-flip"
+  id: "street-fighter-1"
   position: 252
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "street-fighter-1"
+  id: "subsecuencia-1"
   position: 253
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "subsecuencia-1"
+  id: "successio-de-fibonacci"
   position: 254
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "successio-de-fibonacci"
+  id: "sucesion-de-fibonacci-3"
   position: 255
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sucesion-de-fibonacci-3"
+  id: "suma-de-dos-secuencias"
   position: 256
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-de-dos-secuencias"
+  id: "suma-de-pares-y-producto-de-impares"
   position: 257
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-de-pares-y-producto-de-impares"
+  id: "suma-digitos"
   position: 258
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-digitos"
+  id: "suma-els-n-primers-nombres"
   position: 259
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-els-n-primers-nombres"
+  id: "sumas-encadenadas"
   position: 260
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sumas-encadenadas"
+  id: "superbowling"
   position: 261
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "superbowling"
+  id: "superposicion-de-capas"
   position: 262
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "superposicion-de-capas"
+  id: "tpv"
   position: 263
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tpv"
+  id: "tabla-de-multiplicar-1"
   position: 264
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tabla-de-multiplicar-1"
+  id: "tasca"
   position: 265
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tasca"
+  id: "tabla-de-multiplicar-2"
   position: 266
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tabla-de-multiplicar-2"
+  id: "tablero-ajedrez"
   position: 267
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tablero-ajedrez"
+  id: "teclado-robot"
   position: 268
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "teclado-robot"
+  id: "temps-de-descarrega"
   position: 269
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "temps-de-descarrega"
+  id: "tetris-eliminar-linies"
   position: 270
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tetris-eliminar-linies"
+  id: "un-dos-tres"
   position: 271
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "un-dos-tres"
+  id: "ticket-daparcament"
   position: 272
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ticket-daparcament"
+  id: "ticket-machine"
   position: 273
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ticket-machine"
+  id: "tipus-correctes"
   position: 274
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tipus-correctes"
+  id: "tir-amb-arc"
   position: 275
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tir-amb-arc"
+  id: "train-bird"
   position: 276
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "train-bird"
+  id: "tres-en-ratlla"
   position: 277
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tres-en-ratlla"
+  id: "tres-iguales-seguidos"
   position: 278
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tres-iguales-seguidos"
+  id: "triler"
   position: 279
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "triler"
+  id: "encontrando-minas"
   position: 280
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "encontrando-minas"
+  id: "true-index"
   position: 281
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "true-index"
+  id: "fibonacci-n"
   position: 282
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "fibonacci-n"
+  id: "url-parser"
   position: 283
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "url-parser"
+  id: "un-cavall-contra-2-peons"
   position: 284
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "un-cavall-contra-2-peons"
+  id: "unicode-points"
   position: 285
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "unicode-points"
+  id: "valors-correctes"
   position: 286
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "valors-correctes"
+  id: "vendes-acumulades"
   position: 287
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "vendes-acumulades"
+  id: "vocales-mayusculas"
   position: 288
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "vocales-mayusculas"
+  id: "word-highlight"
   position: 289
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "word-highlight"
+  id: "xarxes-privades"
   position: 290
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "xarxes-privades"
+  id: "xifratge-cesar"
   position: 291
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "xifratge-cesar"
+  id: "xirtam"
   position: 292
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "xirtam"
+  id: "xocolata-if"
   position: 293
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "xocolata-if"
+  id: "ceros-debajo-de-la-diagonal"
   position: 294
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "ceros-debajo-de-la-diagonal"
+  id: "trendingtopic"
   position: 295
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "trendingtopic"
+  id: "l33t"
   position: 296
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "l33t"
+  id: "passwd"
   position: 297
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "passwd"
+  id: "stigid-sert"
   position: 298
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "stigid-sert"
+  id: "mapa-aldea"
   position: 299
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "mapa-aldea"
+  id: "bola-de-fuego"
   position: 300
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "bola-de-fuego"
+  id: "frase-en-la-transcripcion"
   position: 301
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "frase-en-la-transcripcion"
+  id: "tetris-col-locar-peca"
   position: 302
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "tetris-col-locar-peca"
+  id: "let-it-snow"
   position: 303
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "let-it-snow"
+  id: "padel-pilota-parets"
   position: 304
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "padel-pilota-parets"
+  id: "natacio-cursa-200-metres"
   position: 305
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "natacio-cursa-200-metres"
+  id: "segmento-adn"
   position: 306
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "segmento-adn"
+  id: "alfabeto-secreto"
   position: 307
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "alfabeto-secreto"
+  id: "matrix-border"
   position: 308
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "matrix-border"
+  id: "matrix-equal-runs"
   position: 309
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "matrix-equal-runs"
+  id: "robot-simulator-nsew"
   position: 310
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "robot-simulator-nsew"
+  id: "suma-4-digitos"
   position: 311
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-4-digitos"
+  id: "suma-alrededor-del-pivote"
   position: 312
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "suma-alrededor-del-pivote"
+  id: "comparar-elementos-consecutivos"
   position: 313
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "comparar-elementos-consecutivos"
+  id: "light-cycles"
   position: 314
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "light-cycles"
+  id: "recortar-secuencia"
   position: 315
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "recortar-secuencia"
+  id: "cintas-regalos-navidad"
   position: 316
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "cintas-regalos-navidad"
+  id: "hacker-control-de-acceso"
   position: 317
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "hacker-control-de-acceso"
+  id: "coleccion-de-vinilos"
   position: 318
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "coleccion-de-vinilos"
+  id: "sistema-autenticacion"
   position: 319
   required: true
   weight: 1.0
 - type: "EXERCISE"
-  id: "sistema-autenticacion"
+  id: "deslizandose-por-el-tablero"
   position: 320
   required: true
   weight: 1.0

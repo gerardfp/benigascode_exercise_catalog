@@ -1,7 +1,7 @@
 ---
 slug: tabla-html
 difficulty: 2.0
-tags: [loops, nested-loops, strings, html, formatted-output, scanner]
+tags: [loops, nested-loops, strings, scanner, formatting]
 ---
 # Tabla HTML
 

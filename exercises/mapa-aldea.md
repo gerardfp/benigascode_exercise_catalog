@@ -1,7 +1,7 @@
 ---
 slug: mapa-aldea
 difficulty: 4.0
-tags: [matrices, i/o, juegos]
+tags: [matrices, io]
 ---
 # El mapa de la aldea
 

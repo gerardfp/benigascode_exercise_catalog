@@ -1,7 +1,7 @@
 ---
 slug: taula-numeros-consecutius
 difficulty: 1.5
-tags: [loops, nested-loops, counter, scanner]
+tags: [loops, nested-loops, scanner, counters]
 ---
 # Una taula de números consecutius
 

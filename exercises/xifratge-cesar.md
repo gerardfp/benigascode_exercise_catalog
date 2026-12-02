@@ -1,7 +1,7 @@
 ---
 slug: xifratge-cesar
 difficulty: 4.0
-tags: [strings, operators, modulo, char-arithmetic]
+tags: [strings, operators, modulo, char]
 ---
 # Xifratge cèsar
 

@@ -1,7 +1,7 @@
 ---
 slug: matrix-equal-runs
 difficulty: 3.0
-tags: [matrix, loops]
+tags: [loops, matrices]
 ---
 # Números iguales consecutivos
 

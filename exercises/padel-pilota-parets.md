@@ -1,7 +1,7 @@
 ---
 slug: padel-pilota-parets
 difficulty: 5.0
-tags: [arrays, matrices, loops, simulacion]
+tags: [arrays, matrices, loops]
 ---
 # Pàdel: la pilota i les parets
 

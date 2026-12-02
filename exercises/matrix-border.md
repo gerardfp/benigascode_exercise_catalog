@@ -1,7 +1,7 @@
 ---
 slug: matrix-border
 difficulty: 4.0
-tags: [matrix, loops]
+tags: [loops, matrices]
 ---
 # Matrix border
 
